@@ -1,0 +1,77 @@
+---
+title: "Aulas particulares"
+subtitle: "Matemática, Estatística e programação, do reforço escolar à faculdade"
+toc: false
+---
+
+Sou professor universitário desde 2010 e já ensinei de crianças do ensino fundamental a profissionais em transição de carreira.
+
+## 📚 Aulas Particulares
+
+Ofereço aulas personalizadas para:
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+### 🎒 Ensino Fundamental e Médio
+- Reforço em Matemática
+- Preparação para vestibulares
+- Acompanhamento escolar
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### 🎓 Universitários
+- Cálculo, Álgebra Linear
+- Estatística e Probabilidade
+- Análise de Dados
+- Programação (R/Python)
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### 💼 Profissionais
+- Estatística aplicada
+- R e Python para dados
+- Transição para Data Science
+- Machine Learning
+:::
+
+:::
+
+---
+
+## 💡 Diferenciais
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+✨ **Professor universitário desde 2010**
+🎯 **Metodologia adaptada** ao seu ritmo e objetivo  
+📖 **Material didático personalizado**  
+📝 **Exercícios com gabarito** para treinar entre as aulas
+:::
+
+::: {.g-col-12 .g-col-md-6}
+📍 **Aulas presenciais** em São Paulo (preferencialmente aos sábados)  
+💻 **Aulas online** para todo o Brasil  
+🔄 **Flexibilidade** de horários  
+📊 **Acompanhamento** de progresso
+:::
+
+:::
+
+---
+
+
+## 📞 Vamos marcar?
+
+Conte o que você precisa estudar e eu respondo com a proposta de uma aula experimental.
+
+[Enviar mensagem](contato.html?assunto=aulas){.btn .btn-success .btn-lg}
+[E-mail](mailto:davimatfacil@gmail.com?subject=Interesse%20em%20Aulas%20Particulares){.btn .btn-outline-secondary .btn-lg}
+
+::: {.callout-tip}
+## Como funciona
+1. Você me escreve contando seus objetivos e dificuldades
+2. Marcamos uma conversa inicial gratuita
+3. Montamos um plano de estudos do seu jeito
+:::

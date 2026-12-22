@@ -1,0 +1,51 @@
+---
+title: "Matemática Fácil"
+subtitle: "Aulas escritas, com calma e passo a passo"
+toc: false
+---
+
+Cada artigo segue o jeito das minhas aulas: um exemplo do dia a dia, a conta feita com calma e, em vários deles, exercícios com gabarito. Equação aqui é balança em equilíbrio: o que faço de um lado, faço do outro.
+
+## 🔢 Matemática Básica
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+#### [Comparando Números Naturais](comparando-numeros-naturais.html)
+[📅 mai/2026]{.text-muted .small}
+
+*Números Naturais | Maior, Menor e Igual*
+
+Uma cesta de compras, quatro símbolos e a dica do 7 e do 4 para nunca mais confundir o maior com o menor.
+
+[Ler artigo →](comparando-numeros-naturais.html){.btn .btn-outline-primary}
+:::
+
+:::
+
+
+## 📈 Matemática Aplicada
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+#### [Oferta e Demanda Linear](oferta-e-demanda-linear.html)
+[📅 mar/2026]{.text-muted .small}
+
+*Função do 1º Grau | Equações | Ponto de Equilíbrio*
+
+O exercício clássico dos primeiros semestres de Administração e Economia, resolvido passo a passo: demanda, oferta e o preço em que as duas se encontram.
+
+[Ler artigo →](oferta-e-demanda-linear.html){.btn .btn-outline-primary}
+:::
+
+:::
+
+
+## 📊 Para ir além: estatística e programação
+
+Os artigos de estatística e machine learning ficam no meu site profissional:
+
+- [Variáveis Dummy em Python](https://davimatfacil.github.io/meu-site/ensino/variaveis-dummy-em-python.html): do vídeo do canal ao OneHotEncoder.
+- [Mesma Ferramenta, Objetivos Diferentes](https://davimatfacil.github.io/meu-site/ensino/inferencia-vs-machine-learning.html): inferência e machine learning com a mesma regressão.
+- [Quanto Vale uma Casa?](https://davimatfacil.github.io/meu-site/ensino/precificando-imoveis.html): regressão múltipla em R.

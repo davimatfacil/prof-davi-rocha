@@ -1,0 +1,53 @@
+---
+title: "Prof. Davi Rocha"
+subtitle: "Matemática Fácil, Fé e Ciência e jogos para aprender brincando"
+description: "Site do Prof. Davi Rocha: aulas de matemática passo a passo, textos de Fé e Ciência e jogos educativos gratuitos."
+page-layout: full
+toc: false
+---
+
+::: {.hero-ensino}
+[Sou professor de Matemática e Estatística desde 2010. Aqui eu explico matemática com calma, mostro como ela conversa com a fé e deixo jogos gratuitos para usar em casa, na igreja ou na sala de aula.]{.lead}
+
+[Começar pela Matemática Fácil](matematica/index.qmd){.btn .btn-primary .btn-lg}
+[Ver os jogos](jogos/index.qmd){.btn .btn-outline-primary .btn-lg}
+:::
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+### 🔢 Matemática Fácil
+Aulas escritas passo a passo, com exemplo do dia a dia e a conta feita com calma. Do básico às funções da faculdade.
+
+[Ler os artigos →](matematica/index.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### ✝️ Fé e Ciência
+O problema do aniversário, os números primos e a derivada, cada um com uma reflexão sobre a criação.
+
+[Ler os textos →](fe-e-ciencia/index.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### 🎲 Jogos
+Jogos bíblicos e de matemática que abrem direto no navegador, no computador ou no celular, sem instalar nada.
+
+[Jogar →](jogos/index.qmd)
+:::
+
+:::
+
+---
+
+## 🎥 No YouTube
+
+Muitas aulas começaram como vídeos no canal. Na página [Vídeos](videos.qmd) estão algumas delas, e o canal completo está no [YouTube](https://www.youtube.com/@DaviRocha_ML).
+
+## 📚 Aulas particulares
+
+Matemática, Estatística, Cálculo e programação em R e Python, presencial em São Paulo ou online.
+
+[Saber mais sobre as aulas](aulas.qmd){.btn .btn-success}

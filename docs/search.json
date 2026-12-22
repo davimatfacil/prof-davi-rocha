@@ -1,0 +1,464 @@
+[
+  {
+    "objectID": "videos.html",
+    "href": "videos.html",
+    "title": "Vídeos",
+    "section": "",
+    "text": "Exemplos do meu jeito de explicar. Os artigos do site retomam várias destas aulas com mais calma.\n\nMatemática BásicaMatemática AplicadaMatemática FinanceiraProbabilidadeProgramação PythonProgramação R\n\n\nComparando Números Naturais\nAula didática sobre conceitos fundamentais para estudantes iniciantes.\n\n\n\n\nOferta e Demanda Linear\nExercício aplicado de funções lineares no contexto econômico.\n\n\n\nFunção Custo, Receita e Lucro\nAplicação de funções lineares em análise de negócios.\n\n\n\n\nTaxa Efetiva e Nominal\nConvenção Linear e Exponencial em Matemática Financeira.\n\n\n\n\nProblema do Aniversário\nConceito fascinante de probabilidades aplicado a um problema clássico.\n\n\n\n\nConversão de Variáveis Categóricas\nComo criar variáveis dummy em Python para Machine Learning.\n\n\n\n\nRenomear Colunas no R\nDica rápida e prática para manipulação de dados em R.\n\n\n\n\n\nVer Mais no Canal →"
+  },
+  {
+    "objectID": "matematica/index.html",
+    "href": "matematica/index.html",
+    "title": "Matemática Fácil",
+    "section": "",
+    "text": "Cada artigo segue o jeito das minhas aulas: um exemplo do dia a dia, a conta feita com calma e, em vários deles, exercícios com gabarito. Equação aqui é balança em equilíbrio: o que faço de um lado, faço do outro."
+  },
+  {
+    "objectID": "matematica/index.html#matemática-básica",
+    "href": "matematica/index.html#matemática-básica",
+    "title": "Matemática Fácil",
+    "section": "🔢 Matemática Básica",
+    "text": "🔢 Matemática Básica\n\n\nComparando Números Naturais\n📅 mai/2026\nNúmeros Naturais | Maior, Menor e Igual\nUma cesta de compras, quatro símbolos e a dica do 7 e do 4 para nunca mais confundir o maior com o menor.\nLer artigo →"
+  },
+  {
+    "objectID": "matematica/index.html#matemática-aplicada",
+    "href": "matematica/index.html#matemática-aplicada",
+    "title": "Matemática Fácil",
+    "section": "📈 Matemática Aplicada",
+    "text": "📈 Matemática Aplicada\n\n\nOferta e Demanda Linear\n📅 mar/2026\nFunção do 1º Grau | Equações | Ponto de Equilíbrio\nO exercício clássico dos primeiros semestres de Administração e Economia, resolvido passo a passo: demanda, oferta e o preço em que as duas se encontram.\nLer artigo →"
+  },
+  {
+    "objectID": "matematica/index.html#para-ir-além-estatística-e-programação",
+    "href": "matematica/index.html#para-ir-além-estatística-e-programação",
+    "title": "Matemática Fácil",
+    "section": "📊 Para ir além: estatística e programação",
+    "text": "📊 Para ir além: estatística e programação\nOs artigos de estatística e machine learning ficam no meu site profissional:\n\nVariáveis Dummy em Python: do vídeo do canal ao OneHotEncoder.\nMesma Ferramenta, Objetivos Diferentes: inferência e machine learning com a mesma regressão.\nQuanto Vale uma Casa?: regressão múltipla em R."
+  },
+  {
+    "objectID": "jogos/index.html",
+    "href": "jogos/index.html",
+    "title": "Jogos",
+    "section": "",
+    "text": "Gosto de ensinar e de programar, e os jogos são onde as duas coisas se encontram. Cada um é feito para ser simples de abrir (basta um link, sem instalar nada), gratuito e bom para jogar em grupo: em casa, na igreja ou na sala de aula. Funcionam no computador e no celular."
+  },
+  {
+    "objectID": "jogos/index.html#jogos-bíblicos",
+    "href": "jogos/index.html#jogos-bíblicos",
+    "title": "Jogos",
+    "section": "✝️ Jogos bíblicos",
+    "text": "✝️ Jogos bíblicos\n\n\n\n\n🧭 Trilha de Abraão\nBíblia 1 a 4 jogadores\nJogo de trilha sobre Gênesis 12–50. Os jogadores partem de Ur dos Caldeus e caminham 40 casas até Gósen, passando pelas histórias de Abraão, Isaque, Jacó e José. Há perguntas de múltipla escolha com a referência bíblica para leitura, e episódios que fazem avançar, voltar, perder a vez ou ganhar estrelas. Vence quem juntar mais estrelas.\n▶ Jogar\n\n\n\n\n\n\n⛵ A Arca de Noé: Jogo da Memória\nBíblia Crianças\nJogo da memória pensado para crianças de cerca de 7 anos. Em 3 fases (4, 6 e 8 pares), a criança encontra os pares de animais e eles entram na arca. Quanto menos jogadas, mais estrelas, e ao fim de cada fase há uma curiosidade de Gênesis com uma pergunta bônus. Conforme os animais são salvos, a chuva diminui e aparece o arco-íris.\n▶ Jogar\n\n\n\n\n\n\n🐑 Davi e Golias\nBíblia Crianças Plataforma\nJogo de plataforma sobre 1 Samuel 17, em três fases curtas. No campo, a criança junta as ovelhas e espanta o leão e o urso para livrar os cordeiros. No ribeiro, pula de pedra em pedra e escolhe 5 pedras lisas. No vale de Elá, tira a armadura de Saul, desvia das afrontas do gigante e lança a pedra com a funda na hora certa. Cada fase mostra o versículo daquela parte da história.\n▶ Jogar\n\n\n\n\n\n\n🃏 Juízes: Jogo da Memória\nBíblia Crianças\nJogo da memória sobre o livro de Juízes: a criança junta cada juiz com o que ele fez, como Gideão com os 300 homens e as tochas, ou Débora julgando debaixo da palmeira. São 8 juízes, de Otniel a Sansão, cada um com a referência para ler. No modo fácil são 4 pares e a carta do juiz traz um desenho de dica; no normal são os 8 pares, e a criança precisa lembrar da história.\n▶ Jogar\n\n\n\n\n\n\n☁️ Labirinto do Êxodo\nBíblia Crianças Labirinto\nJogo de labirinto sobre Êxodo 13–17. A criança guia o povo de Israel pelo deserto, numa grade vista de cima, e passa por quatro paradas: segue a coluna de nuvem e de fogo, leva a madeira às águas amargas de Mara, recolhe o maná um dia de cada vez e leva Moisés até a rocha que dá água. Há uma aba para os pequenos e outra para 8 a 12 anos, e o labirinto muda a cada partida. A lição que amarra tudo: Deus cuida de nós um dia de cada vez.\n▶ Jogar"
+  },
+  {
+    "objectID": "jogos/index.html#jogos-de-matemática",
+    "href": "jogos/index.html#jogos-de-matemática",
+    "title": "Jogos",
+    "section": "🧮 Jogos de matemática",
+    "text": "🧮 Jogos de matemática\n\n\n\n\n🚢 Arca da Tabuada\nMatemática Bíblia Em família\nPara o adulto e a criança jogarem juntos. A criança resolve problemas da tabuada do 2 ao 10 em histórias sobre Noé, e o adulto lê a cena e faz perguntas de conversa. A cada acerto, um animal entra na arca. No final, a família pega a Bíblia para encontrar um versículo.\n▶ Jogar\n\n\n\n\n\n\n🏁 Conquista da Grade\nMatemática Porcentagem Com um adulto\nPara a criança entender que porcentagem é uma parte de 100: numa grade 10×10, 1 quadradinho vale 1%. Ela pinta e confere os palpites nas Missões (50%, 25%, 10% e outros valores), joga cartas para completar exatamente 100% e responder “quanto falta?” na Conquista, e no Mercadinho usa a porcentagem como desconto em reais. O jogo traz um guia para o adulto conduzir a conversa, e dá para personalizar os nomes pelo link.\n▶ Jogar\n\n\n\n\n\n\n🍞 Divisão: Pães e Cestos\nMatemática 6º ano\nPara aprender (ou reforçar) a divisão, com um tema bíblico discreto. No nível 1, o aluno reparte pães em cestos e vê a divisão e o resto acontecerem. Nos níveis 2 e 3, o jogo guia a conta passo a passo, com divisor de 1 e de 2 algarismos, e mostra o feedback no ponto exato do erro.\n▶ Jogar\n\n\n\n\n\n\n⚖️ Balança do Peso Justo e Mercador Honesto\nMatemática Bíblia Equações\nDois jogos sobre equações do 1º grau com uma balança de pratos. Na Balança do Peso Justo, o desafio é descobrir quanto pesa o saco misterioso x mantendo a balança justa: o que sai de um prato sai do outro. No Mercador Honesto, é preciso conferir se o mercador falou a verdade. Os dois trazem referências de Provérbios sobre balanças justas.\n▶ Balança do Peso Justo ▶ Mercador Honesto\n\n\n\n\n\n\n⚔️ Batalha de Funções\nMatemática Cálculo\nFunções matemáticas batalham na tela. Quando uma função encontra um operador (derivada ou integral), a matemática acontece à vista: x³ vira 3x², depois 6x, depois 6, e por fim a função some. Cada operador tem cargas limitadas e algumas funções têm curiosidades, como eˣ, que não muda ao ser derivada, e sen e cos, que giram em ciclo.\n▶ Jogar"
+  },
+  {
+    "objectID": "jogos/index.html#sugestões-e-uso-em-sala",
+    "href": "jogos/index.html#sugestões-e-uso-em-sala",
+    "title": "Jogos",
+    "section": "💬 Sugestões e uso em sala",
+    "text": "💬 Sugestões e uso em sala\nTem uma ideia de jogo ou de pergunta, quer usar algum deles com a sua turma ou grupo, ou é professor ou desenvolvedor e quer replicar um dos jogos? Escreva para mim.\nEnviar mensagem"
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html",
+    "href": "fe-e-ciencia/problema-do-aniversario.html",
+    "title": "O Problema do Aniversário",
+    "section": "",
+    "text": "Imagine uma sala com 50 pessoas. Pode ser uma turma de faculdade, uma reunião de condomínio, uma festa de família. Eu chego e faço uma aposta com você:\n\n“Aposto que aqui dentro existem pelo menos duas pessoas que fazem aniversário no mesmo dia.”\n\nVocê pensa: o ano tem 365 dias e a sala tem só 50 pessoas. Sobram dias demais! A chance de eu ganhar deve ser pequena, talvez uns 15%, não é verdade?\nPois bem… a chance de eu ganhar essa aposta é de 97%. E com apenas 23 pessoas ela já passa de 50%.\nEsse é o famoso Problema do Aniversário, um dentre muitos resultados surpreendentes da probabilidade. E o melhor: dá para fazer a conta na mão, passo a passo. Vamos fazer juntos!"
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#uma-aposta-que-parece-fácil-de-ganhar",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#uma-aposta-que-parece-fácil-de-ganhar",
+    "title": "O Problema do Aniversário",
+    "section": "",
+    "text": "Imagine uma sala com 50 pessoas. Pode ser uma turma de faculdade, uma reunião de condomínio, uma festa de família. Eu chego e faço uma aposta com você:\n\n“Aposto que aqui dentro existem pelo menos duas pessoas que fazem aniversário no mesmo dia.”\n\nVocê pensa: o ano tem 365 dias e a sala tem só 50 pessoas. Sobram dias demais! A chance de eu ganhar deve ser pequena, talvez uns 15%, não é verdade?\nPois bem… a chance de eu ganhar essa aposta é de 97%. E com apenas 23 pessoas ela já passa de 50%.\nEsse é o famoso Problema do Aniversário, um dentre muitos resultados surpreendentes da probabilidade. E o melhor: dá para fazer a conta na mão, passo a passo. Vamos fazer juntos!"
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#antes-da-conta-as-regras-do-jogo",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#antes-da-conta-as-regras-do-jogo",
+    "title": "O Problema do Aniversário",
+    "section": "Antes da conta: as regras do jogo",
+    "text": "Antes da conta: as regras do jogo\nToda conta de probabilidade começa com algumas hipóteses simplificadoras. Aqui vamos usar três:\n\nO ano tem 365 dias. Deixamos o 29 de fevereiro de fora.\nTodos os dias são igualmente prováveis para um nascimento.\nOs aniversários das pessoas são independentes: não há gêmeos na sala.\n\nNa vida real os nascimentos não são perfeitamente iguais ao longo do ano (há meses com mais nascimentos que outros). Curiosamente, isso só aumenta a chance de coincidência. Ou seja, as nossas contas estão até sendo “generosas” com quem aposta contra."
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#o-truque-calcular-o-contrário",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#o-truque-calcular-o-contrário",
+    "title": "O Problema do Aniversário",
+    "section": "O truque: calcular o contrário",
+    "text": "O truque: calcular o contrário\nCalcular diretamente “a chance de existir pelo menos um par” é trabalhoso: pode ser um par, dois pares, três pessoas no mesmo dia… São muitos casos.\nO caminho mais esperto é calcular o contrário: a chance de ninguém coincidir. Depois é só subtrair de 1.\n\\[P(\\text{pelo menos um par}) = 1 - P(\\text{ninguém coincide})\\]\nE a chance de ninguém coincidir é fácil de montar, pessoa por pessoa. Vamos imaginar as pessoas entrando na sala uma de cada vez."
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#fazendo-na-mão-2-3-e-4-pessoas",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#fazendo-na-mão-2-3-e-4-pessoas",
+    "title": "O Problema do Aniversário",
+    "section": "Fazendo na mão: 2, 3 e 4 pessoas",
+    "text": "Fazendo na mão: 2, 3 e 4 pessoas\nCom 2 pessoas. A primeira pessoa pode ter nascido em qualquer dia: são 365 dias livres em 365, ou seja, \\(\\frac{365}{365} = 1\\). A segunda precisa nascer num dia diferente do da primeira: sobram 364 dias livres.\n\\[P(\\text{ninguém coincide}) = \\frac{365}{365} \\times \\frac{364}{365} = 0{,}99726\\]\n\\[P(\\text{par}) = 1 - 0{,}99726 = 0{,}00274 \\approx 0{,}27\\%\\]\nBem pequena, como a intuição esperava.\nCom 3 pessoas. A terceira precisa fugir dos dois dias já ocupados: sobram 363.\n\\[P(\\text{ninguém coincide}) = \\frac{365}{365} \\times \\frac{364}{365} \\times \\frac{363}{365} = 0{,}99726 \\times 0{,}99452 = 0{,}99180\\]\n\\[P(\\text{par}) = 1 - 0{,}99180 \\approx 0{,}82\\%\\]\nCom 4 pessoas. A quarta tem 362 dias livres.\n\\[P(\\text{ninguém coincide}) = 0{,}99180 \\times \\frac{362}{365} = 0{,}99180 \\times 0{,}99178 = 0{,}98364\\]\n\\[P(\\text{par}) = 1 - 0{,}98364 \\approx 1{,}64\\%\\]\nPercebeu o padrão? Cada pessoa nova multiplica a chance de ninguém coincidir por um número um pouquinho menor que 1. Um pouquinho de cada vez… mas são muitas multiplicações."
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#a-fórmula-geral",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#a-fórmula-geral",
+    "title": "O Problema do Aniversário",
+    "section": "A fórmula geral",
+    "text": "A fórmula geral\nVamos olhar com calma para o padrão das contas acima. Cada pessoa que entra na sala encontra alguns dias já “ocupados” pelas pessoas que entraram antes dela:\n\n\n\n\n\n\n\n\n\nQuem entra\nQuantas pessoas já estão na sala\nDias livres\nFator da conta\n\n\n\n\n1ª pessoa\n0\n\\(365 - 0 = 365\\)\n\\(\\frac{365}{365}\\)\n\n\n2ª pessoa\n1\n\\(365 - 1 = 364\\)\n\\(\\frac{364}{365}\\)\n\n\n3ª pessoa\n2\n\\(365 - 2 = 363\\)\n\\(\\frac{363}{365}\\)\n\n\n4ª pessoa\n3\n\\(365 - 3 = 362\\)\n\\(\\frac{362}{365}\\)\n\n\n\nRepare na coluna do meio: quando a 4ª pessoa entra, 3 já estão lá dentro. Quando a 10ª entra, 9 já estão lá. Sempre uma a menos que a posição de quem está entrando.\nEntão, quando a pessoa de número \\(k\\) entra, já há \\(k - 1\\) pessoas na sala. Como estamos calculando o caso em que ninguém coincide, cada uma delas ocupa um dia diferente: são \\(k - 1\\) dias ocupados. Sobram:\n\\[\\text{dias livres para a } k\\text{-ésima pessoa} = 365 - (k - 1)\\]\nA última pessoa de um grupo de \\(n\\) pessoas é a de número \\(k = n\\). Ela encontra \\(n - 1\\) pessoas na sala e, portanto, \\(365 - (n - 1)\\) dias livres. Por exemplo, num grupo de 23 pessoas, a 23ª encontra 22 dias ocupados e \\(365 - 22 = 343\\) dias livres.\nJuntando tudo, multiplicamos um fator para cada pessoa, da 1ª até a \\(n\\)-ésima:\n\\[P(\\text{ninguém coincide}) = \\frac{365}{365} \\times \\frac{364}{365} \\times \\frac{363}{365} \\times \\cdots \\times \\frac{365 - (n-1)}{365}\\]\nPara 23 pessoas, isso é:\n\\[P(\\text{ninguém coincide}) = \\frac{365}{365} \\times \\frac{364}{365} \\times \\cdots \\times \\frac{343}{365} = 0{,}4927\\]\nE, como antes:\n\\[P(\\text{pelo menos um par}) = 1 - P(\\text{ninguém coincide})\\]\nFazendo essa conta para alguns tamanhos de grupo:\n\n\n\n\n\n\n\n\nPessoas na sala\nChance de pelo menos um par\nNúmero de pares possíveis\n\n\n\n\n5\n2,7%\n10\n\n\n10\n11,7%\n45\n\n\n20\n41,1%\n190\n\n\n23\n50,7%\n253\n\n\n30\n70,6%\n435\n\n\n40\n89,1%\n780\n\n\n50\n97,0%\n1.225\n\n\n60\n99,4%\n1.770\n\n\n\nCom 23 pessoas, ganhar a aposta é como tirar cara ou coroa. Com 50, é quase certeza."
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#por-que-a-nossa-intuição-erra-tanto",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#por-que-a-nossa-intuição-erra-tanto",
+    "title": "O Problema do Aniversário",
+    "section": "Por que a nossa intuição erra tanto?",
+    "text": "Por que a nossa intuição erra tanto?\nPorque, quando ouvimos a pergunta, pensamos automaticamente em nós mesmos: “Qual a chance de alguém aqui fazer aniversário no meu dia?”\nAqui a conta muda. Numa sala de 50 pessoas, você compara o seu aniversário com as outras 49. Cada uma tem \\(\\frac{364}{365}\\) de chance de não cair no seu dia:\n\\[P(\\text{alguém no meu dia}) = 1 - \\left(\\frac{364}{365}\\right)^{49} = 1 - 0{,}874 \\approx 12{,}6\\%\\]\nOu seja: 12,6% para “alguém no meu dia” contra 97% para “quaisquer duas pessoas”. É exatamente essa diferença que a linha tracejada do gráfico mostra.\nA pergunta do aniversário envolve todas as relações da sala. A Ana pode coincidir com o Caio, o Caio com a Eva, a Bia com o Davi… Cada par de pessoas é uma nova chance de coincidência.\nE quantos pares existem? Cada pessoa pode formar par com as outras \\(n-1\\), mas assim cada par é contado duas vezes (Ana–Caio é o mesmo par que Caio–Ana). Por isso dividimos por 2:\n\\[\\text{número de pares} = \\frac{n \\times (n-1)}{2}\\]\n\n\n\n\n\n\nCom 5 pessoas: \\(\\frac{5 \\times 4}{2} = 10\\) pares.\nCom 23 pessoas: \\(\\frac{23 \\times 22}{2} = 253\\) pares.\nCom 50 pessoas: \\(\\frac{50 \\times 49}{2} = 1.225\\) pares!\n\nAgora uma curiosidade bonita. Para ter 50% de chance de alguém fazer aniversário no seu dia, você precisaria de cerca de 253 outras pessoas. Esse número já apareceu ali em cima: é a quantidade de pares que se forma com as 23 pessoas da aposta. A intuição conta as pessoas; a matemática conta as relações entre elas."
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#ensina-nos-a-contar-os-nossos-dias",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#ensina-nos-a-contar-os-nossos-dias",
+    "title": "O Problema do Aniversário",
+    "section": "Ensina-nos a contar os nossos dias",
+    "text": "Ensina-nos a contar os nossos dias\nNo Salmo 90, o único salmo atribuído a Moisés, há um pedido que sempre me chamou atenção:\n\n“Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sábios.” — Salmo 90:12\n\nMoisés pede para aprender a contar os dias. E repare: ele pede para ser ensinado, como quem reconhece que, sozinhos, contamos mal.\nO problema do aniversário mostra isso de um jeito muito concreto. Diante de 365 dias e 50 pessoas, quase todo mundo erra a conta, e erra feio: chuta 15% quando a resposta é 97%. Precisamos de um método, de humildade para fazer a conta com cuidado e de disposição para aceitar quando o resultado contraria o que achávamos.\nO mesmo salmo lembra que a nossa vida dura setenta, oitenta anos (v. 10). Setenta anos são \\(70 \\times 365 = 25.550\\) dias. Parece muito, mas é um número que cabe numa calculadora. Contar os dias, no sentido do Salmo, é perceber que eles são finitos, que cada um importa e que viver com sabedoria começa por enxergar a realidade como ela é."
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#a-conta-que-olha-para-o-outro",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#a-conta-que-olha-para-o-outro",
+    "title": "O Problema do Aniversário",
+    "section": "A conta que olha para o outro",
+    "text": "A conta que olha para o outro\nO erro da intuição tem uma lição a mais. Ela erra porque olha para “o meu dia”. A conta certa olha para todas as relações da sala.\nPaulo, ao descrever a igreja como um corpo, mostra como os membros estão ligados uns aos outros:\n\n“De maneira que, se um membro padece, todos os membros padecem com ele; e, se um membro é honrado, todos os membros se regozijam com ele.” — 1 Coríntios 12:26\n\nNuma comunidade de 50 pessoas, existem 50 vidas e 1.225 relações entre elas. Talvez seja por isso que a vida em comunidade surpreende tanto, para o bem e para o mal. A riqueza (e a complexidade) de um grupo cresce no ritmo dos pares, bem mais rápido que o número de pessoas."
+  },
+  {
+    "objectID": "fe-e-ciencia/problema-do-aniversario.html#coincidência-ou-providência",
+    "href": "fe-e-ciencia/problema-do-aniversario.html#coincidência-ou-providência",
+    "title": "O Problema do Aniversário",
+    "section": "Coincidência ou providência?",
+    "text": "Coincidência ou providência?\nQuantas vezes já ouvimos: “Não acredito, você faz aniversário no mesmo dia que eu! Isso é um sinal!”\nA matemática nos ajuda a ter discernimento aqui. Numa sala de 50 pessoas, encontrar dois aniversários iguais é o esperado. Chamar isso de milagre seria contar mal os dias.\nE isso combina com a fé. A Bíblia sempre colocou o “acaso” debaixo do governo de Deus:\n\n“A sorte se lança no regaço, mas do SENHOR procede toda a sua disposição.” — Provérbios 16:33\n\nAs leis da probabilidade, que fazem o 97% aparecer em qualquer sala do mundo, também são parte da ordem que o Criador colocou na criação. O que para nós parece aleatório, para Ele é conhecido em detalhes:\n\n“E até mesmo os cabelos da vossa cabeça estão todos contados.” — Mateus 10:30\n\nNós precisamos de fórmulas, tabelas e gráficos para contar os dias. Deus conta até os cabelos.\n\n\n\n\n\n\n\nDica💻 Quer conferir no computador?\n\n\n\nCom poucas linhas de Python você reproduz a tabela inteira:\ndef chance_de_par(n):\n    ninguem = 1.0\n    for k in range(1, n + 1):              # pessoa 1, 2, ..., n\n        ninguem *= (365 - (k - 1)) / 365   # a k-ésima pessoa tem 365 - (k - 1) dias livres\n    return 1 - ninguem\n\nfor n in [5, 10, 20, 23, 30, 40, 50, 60]:\n    print(n, \"pessoas:\", round(100 * chance_de_par(n), 1), \"%\")\n\n\n\n\n\n\n\n\nNota🎥 Assista à aula\n\n\n\nAnos atrás gravei uma aula sobre o Problema do Aniversário para o meu canal. Naquela época os vídeos eram dedicados só ao ensino da matemática, então a aula traz as contas e o raciocínio do problema, sem a reflexão de fé deste artigo. Os dois se completam: o vídeo ensina a matemática, e este texto acrescenta a reflexão.\n\n\n\n\nEntão, quanto vale a sua intuição?\nEla é um bom ponto de partida, e a conta feita com cuidado confirma ou corrige o que ela diz. O problema do aniversário nos ensina a desconfiar do primeiro chute, a fazer a conta com cuidado e a olhar para as relações entre todos. E nos lembra do pedido de Moisés: que Deus nos ensine a contar os nossos dias, para que alcancemos corações sábios.\nCitações bíblicas: Almeida Revista e Corrigida (ARC)."
+  },
+  {
+    "objectID": "fe-e-ciencia/index.html",
+    "href": "fe-e-ciencia/index.html",
+    "title": "Fé e Ciência",
+    "section": "",
+    "text": "Textos em tom de conversa, com conta feita passo a passo e um versículo para pensar junto. Do mais novo para o mais antigo.\n\n\nO Problema do Aniversário\n📅 out/2026\nProbabilidade | Contagem | Reflexão\nPor que 23 pessoas já bastam para 50% de chance de aniversários iguais, e o que o Salmo 90:12 nos ensina sobre contar os dias.\nLer artigo →\n\n\nNúmeros Primos, Átomos e Criação\n📅 jun/2026\nTeoria dos Números | Criptografia | Reflexão\nOs números que não se misturam com ninguém — e o que o Teorema Fundamental da Aritmética revela sobre o Criador.\nLer artigo →\n\n\nO Galinheiro de Descartes\n📅 fev/2026\nOtimização | Cálculo Diferencial\nComo um problema simples de galinheiro revela o poder da derivada — e por que o homem de exatas é um Imitador do Criador.\nLer artigo →"
+  },
+  {
+    "objectID": "contato.html",
+    "href": "contato.html",
+    "title": "Fale comigo",
+    "section": "",
+    "text": "Seu nome\n    \n  \n\n  \n    Seu e-mail\n    \n  \n\n  \n    Sobre o que você quer falar?\n    \n      Aulas particulares\n      Jogos e uso em sala\n      Fé e Ciência\n      Outro assunto\n    \n  \n\n  \n    Mensagem\n    \n  \n\n  Enviar mensagem\n  \n  Seu nome e e-mail são usados só para eu responder.\n\n\n\nPrefere falar por outro canal? E-mail · LinkedIn"
+  },
+  {
+    "objectID": "aulas.html",
+    "href": "aulas.html",
+    "title": "Aulas particulares",
+    "section": "",
+    "text": "Sou professor universitário desde 2010 e já ensinei de crianças do ensino fundamental a profissionais em transição de carreira."
+  },
+  {
+    "objectID": "aulas.html#aulas-particulares",
+    "href": "aulas.html#aulas-particulares",
+    "title": "Aulas particulares",
+    "section": "📚 Aulas Particulares",
+    "text": "📚 Aulas Particulares\nOfereço aulas personalizadas para:\n\n\n🎒 Ensino Fundamental e Médio\n\nReforço em Matemática\nPreparação para vestibulares\nAcompanhamento escolar\n\n\n\n🎓 Universitários\n\nCálculo, Álgebra Linear\nEstatística e Probabilidade\nAnálise de Dados\nProgramação (R/Python)\n\n\n\n💼 Profissionais\n\nEstatística aplicada\nR e Python para dados\nTransição para Data Science\nMachine Learning"
+  },
+  {
+    "objectID": "aulas.html#diferenciais",
+    "href": "aulas.html#diferenciais",
+    "title": "Aulas particulares",
+    "section": "💡 Diferenciais",
+    "text": "💡 Diferenciais\n\n\n✨ Professor universitário desde 2010 🎯 Metodologia adaptada ao seu ritmo e objetivo\n📖 Material didático personalizado\n📝 Exercícios com gabarito para treinar entre as aulas\n\n\n📍 Aulas presenciais em São Paulo (preferencialmente aos sábados)\n💻 Aulas online para todo o Brasil\n🔄 Flexibilidade de horários\n📊 Acompanhamento de progresso"
+  },
+  {
+    "objectID": "aulas.html#vamos-marcar",
+    "href": "aulas.html#vamos-marcar",
+    "title": "Aulas particulares",
+    "section": "📞 Vamos marcar?",
+    "text": "📞 Vamos marcar?\nConte o que você precisa estudar e eu respondo com a proposta de uma aula experimental.\nEnviar mensagem E-mail\n\n\n\n\n\n\nDicaComo funciona\n\n\n\n\nVocê me escreve contando seus objetivos e dificuldades\nMarcamos uma conversa inicial gratuita\nMontamos um plano de estudos do seu jeito"
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "",
+    "text": "Havia uma frase que o Prof. Aguinaldo Prandini Ricieri, físico e prof. pelo ITA, matemático por vocação, repetia nas suas aulas com uma certa frequência:\n\n“O homem de exatas é um Imitador do Criador.”\n\nEle se declarava ateu, o que tornava a frase ainda mais curiosa. Mas o que ele queria dizer ficava claro quando você olhava para os exemplos que ele trazia.\nNos anos 90, as montadoras começaram a arredondar os carros. Saíram as formas quadradas, angulosas, e entraram as curvas suaves. Ricieri apontava para isso e perguntava: por que? A resposta era matemática… e vinha da natureza. A gota d’água, por exemplo, ao cair, assume uma forma que minimiza o arrasto aerodinâmico. Os engenheiros não inventaram esse design. Eles o copiaram. Matematizaram o que a natureza já “exibia” há milênios.\nEssa era a filosofia do curso que fiz em 97/98 — o famoso Matemática Aplicada à Vida, ministrado aos sábados à tarde e aos domingos de manhã (sim, 7h da manhã, e a sala estava cheia viu!) lá no Anglo Tamandaré. O prof. Ricieri não ensinava fórmulas soltas. Ele ensinava contexto. Ensinava que por trás de cada símbolo matemático havia um ser humano, às vezes genial, às vezes obcecado, às vezes em guerra com outro matemático tentando resolver um problema real do seu tempo.\nOuvíamos histórias da rivalidade feroz entre Newton e Leibniz, da correspondência entre Fermat e Pascal discutindo jogos de azar (e inventando a teoria das probabilidades), das contribuições de Euler, Lagrange, Legendre, Gauss, do jovem Galois que morreu num duelo aos 20 anos com toda a sua matemática ainda por ser descoberta. Matemática não era uma lista de técnicas. Era uma narrativa humana de séculos.\nE foi numa dessas aulas que ele chegou com um problema que nunca mais saiu da minha cabeça e me fez perceber pra que serve a matemática…"
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html#o-homem-que-via-matemática-em-tudo",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html#o-homem-que-via-matemática-em-tudo",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "",
+    "text": "Havia uma frase que o Prof. Aguinaldo Prandini Ricieri, físico e prof. pelo ITA, matemático por vocação, repetia nas suas aulas com uma certa frequência:\n\n“O homem de exatas é um Imitador do Criador.”\n\nEle se declarava ateu, o que tornava a frase ainda mais curiosa. Mas o que ele queria dizer ficava claro quando você olhava para os exemplos que ele trazia.\nNos anos 90, as montadoras começaram a arredondar os carros. Saíram as formas quadradas, angulosas, e entraram as curvas suaves. Ricieri apontava para isso e perguntava: por que? A resposta era matemática… e vinha da natureza. A gota d’água, por exemplo, ao cair, assume uma forma que minimiza o arrasto aerodinâmico. Os engenheiros não inventaram esse design. Eles o copiaram. Matematizaram o que a natureza já “exibia” há milênios.\nEssa era a filosofia do curso que fiz em 97/98 — o famoso Matemática Aplicada à Vida, ministrado aos sábados à tarde e aos domingos de manhã (sim, 7h da manhã, e a sala estava cheia viu!) lá no Anglo Tamandaré. O prof. Ricieri não ensinava fórmulas soltas. Ele ensinava contexto. Ensinava que por trás de cada símbolo matemático havia um ser humano, às vezes genial, às vezes obcecado, às vezes em guerra com outro matemático tentando resolver um problema real do seu tempo.\nOuvíamos histórias da rivalidade feroz entre Newton e Leibniz, da correspondência entre Fermat e Pascal discutindo jogos de azar (e inventando a teoria das probabilidades), das contribuições de Euler, Lagrange, Legendre, Gauss, do jovem Galois que morreu num duelo aos 20 anos com toda a sua matemática ainda por ser descoberta. Matemática não era uma lista de técnicas. Era uma narrativa humana de séculos.\nE foi numa dessas aulas que ele chegou com um problema que nunca mais saiu da minha cabeça e me fez perceber pra que serve a matemática…"
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html#quantos-metros-de-tela-você-tem",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html#quantos-metros-de-tela-você-tem",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "“Quantos metros de tela você tem?”",
+    "text": "“Quantos metros de tela você tem?”\nEle chegou ao quadro, pegou o giz, e começou:\n“Você tem uma quantidade fixa de tela para construir um galinheiro retangular. Um lado vai ser encostado na parede do galpão; esse lado é de graça. Você quer usar toda a tela nos outros três lados. Qual deve ser o formato do galinheiro para que as galinhas tenham o máximo de espaço?”\nParece simples. E é. Mas a maioria das pessoas, sem pensar matematicamente, tentaria fazer um quadrado, ou dividir a tela em partes iguais. A matemática revela que a intuição nem sempre acerta."
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html#entra-descartes-e-seu-plano",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html#entra-descartes-e-seu-plano",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "Entra Descartes — e seu plano",
+    "text": "Entra Descartes — e seu plano\nAntes de resolver, vale entender por que Ricieri chamava esse problema de “o galinheiro de Descartes”.\nRené Descartes (1596–1650) foi o matemático que uniu dois mundos que pareciam separados: a geometria e a álgebra. Ele criou o sistema de coordenadas cartesianas, lembra da escola? Aquele plano com eixo \\(x\\) e eixo \\(y\\) que todo estudante conhece. A ideia parece simples hoje, mas é fundamental para todo o avanço que a matemática teve posteriormente: é o que permitiu Newton e Leibniz desenvolverem o Cálculo poucas décadas depois.\nSem Descartes, o galinheiro seria apenas um problema de intuição. Com Descartes, ele se torna um problema que a matemática resolve com precisão."
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html#montando-o-problema-no-plano-cartesiano",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html#montando-o-problema-no-plano-cartesiano",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "Montando o problema no plano cartesiano",
+    "text": "Montando o problema no plano cartesiano\nVamos chamar de \\(L\\) o comprimento total de tela disponível. O galinheiro tem três lados — dois lados de comprimento \\(y\\) (perpendiculares à parede) e um lado de comprimento \\(x\\) (paralelo à parede):\nparede (grátis)\n|←————————— x —————————→|\n|                         |\ny                         y\n|                         |\n|_________________________|\nA restrição — o que limita o problema — é a quantidade de tela:\n\\[x + 2y = L\\]\nO objetivo é maximizar a área:\n\\[A = x \\cdot y\\]\nAqui é onde Descartes entra de verdade: expressamos tudo em função de uma única variável. Da restrição, tiramos \\(x\\):\n\\[x = L - 2y\\]\nSubstituímos na equação da área:\n\\[A(y) = (L - 2y) \\cdot y = Ly - 2y^2\\]\nAgora temos a área como uma função de \\(y\\), uma parábola com concavidade para baixo. E o máximo de uma parábola é exatamente o seu vértice."
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html#a-derivada-revela-o-segredo",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html#a-derivada-revela-o-segredo",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "A derivada revela o segredo",
+    "text": "A derivada revela o segredo\nPara encontrar o ponto de máximo, calculamos a derivada de \\(A\\) em relação a \\(y\\) e igualamos a zero:\n\\[A'(y) = L - 4y = 0\\]\n\\[\\boxed{y = \\frac{L}{4}}\\]\nVoltando para encontrar \\(x\\):\n\\[x = L - 2 \\cdot \\frac{L}{4} = \\frac{L}{2}\\]\nResultado: o lado paralelo à parede deve ter o dobro do comprimento dos lados perpendiculares. Se você tem 40 metros de tela, por exemplo, \\(x = 20\\,\\text{m}\\) e \\(y = 10\\,\\text{m}\\), com área máxima de:\n\\[A_{max} = 20 \\times 10 = 200\\,\\text{m}^2\\]\nQualquer outra proporção daria uma área menor. A matemática garante isso."
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html#o-que-isso-tem-a-ver-com-carros-galinhas-e-natureza",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html#o-que-isso-tem-a-ver-com-carros-galinhas-e-natureza",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "O que isso tem a ver com carros, galinhas e natureza",
+    "text": "O que isso tem a ver com carros, galinhas e natureza\nO problema do galinheiro pertence a uma família enorme de problemas chamada otimização — encontrar o melhor valor possível (máximo ou mínimo) dentro de certas restrições. É exatamente o que os engenheiros fazem ao projetar a carroceria de um carro: minimizar o arrasto com o mínimo de material. É o que o Criador fez ao criar a natureza, ao moldar a gota d’água, a carapaça da tartaruga, o ovo, a teia da aranha, tudo otimizado!!!\nO prof. Ricieri dizia que um matemático não deveria apenas saber calcular — deveria saber vender seu conhecimento, como faz um médico ou um advogado. Esse raciocínio de otimização, que parece abstrato no galinheiro, era o mesmo que ele aplicava em consultorias para empresas inteiras, reduzindo custo de embalagens, otimizando rotas, maximizando produção agrícola.\nO galinheiro é só um exemplo, mas foi o que me fez entender o que o Ricieri queria dizer. Matemática não é uma disciplina escolar. É uma linguagem para resolver o que importa: reduzir desperdício, aumentar produção, entender a natureza."
+  },
+  {
+    "objectID": "fe-e-ciencia/galinheiro-de-descartes.html#por-que-esse-problema-nunca-saiu-da-minha-cabeça",
+    "href": "fe-e-ciencia/galinheiro-de-descartes.html#por-que-esse-problema-nunca-saiu-da-minha-cabeça",
+    "title": "O Galinheiro de Descartes: quando a matemática imita o Criador",
+    "section": "Por que esse problema nunca saiu da minha cabeça",
+    "text": "Por que esse problema nunca saiu da minha cabeça\nTalvez porque ele seja honesto. Ele não fingia que matemática era fácil, mas mostrava que ela era acessível quando você entende para que serve. O galinheiro tem uma galinha, tem parede, tem um problema concreto e a solução aparece de forma natural, quase inevitável, quando você coloca tudo no plano de Descartes e deixa a derivada fazer o trabalho.\nOutro motivo provavelmente é que ouvir que sou “imitador do criador”, me remete a Gênesis 1:26-28. Lá temos o relato da criação do homem por Deus à sua própria imagem e semelhança. Assim, inspirados pelo Criador, nós matemáticos temos no coração o desejo de criar, descobrir e explorar a natureza.\n\n\n\n\n\n\n\nDica🐔 Explore o Galinheiro Interativamente!\n\n\n\nVeja o galinheiro mudar de proporção em tempo real enquanto a área é plotada como parábola.\nAbrir Explorador do Galinheiro →\n\n\nEntão para que serve a matemática?\nA resposta é: serve para não desperdiçar tela de galinheiro. Serve para projetar carros. Serve para entender por que a natureza é tão eficiente. Mas serve, acima de tudo, para revelar para que existimos, ou seja, para imitar o nosso Criador. “Sede, pois, imitadores de Deus, como filhos amados.” — Efésios 5:1."
+  },
+  {
+    "objectID": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html",
+    "href": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html",
+    "title": "Números Primos, Átomos e Criação",
+    "section": "",
+    "text": "Você sabia que existe um conjunto de números que são anti sociais, não se misturam?\nIsso não é uma característica muito boa para as pessoas, não é verdade? Existimos para sermos sociáveis, fomos criados para socializar com Deus e com os homens! Deus viu que o homem estava sozinho na criação, e com isso decidiu criar uma companheira pra ele. Gênesis 2:18.\nOs nossos números anti sociais são os chamados números primos. Não sei se você os conhece ou lembra deles da época da escola!"
+  },
+  {
+    "objectID": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#o-que-são-números-primos",
+    "href": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#o-que-são-números-primos",
+    "title": "Números Primos, Átomos e Criação",
+    "section": "O que são números primos?",
+    "text": "O que são números primos?\nEles têm uma característica interessante. São números que são divisíveis apenas por 1 e por eles mesmos. Se tentarmos fazer a divisão com outros números, a conta não dá exata!\nOs primeiros números primos são: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29…\n\n\n\n\n\nPor exemplo, o 5:\n\n\\(5 \\div 1 = 5\\) ✅ Fluxo perfeito\n\\(5 \\div 5 = 1\\) ✅ Fluxo perfeito\n\\(5 \\div 2 = 2\\) com resto 1 ❌ A conta não fecha!\n\n\n\n\n\n\nOu seja, o 5 — assim como todos os primos — é anti social: não se divide com mais ninguém além do 1 e de si mesmo!"
+  },
+  {
+    "objectID": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#os-átomos-dos-números",
+    "href": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#os-átomos-dos-números",
+    "title": "Números Primos, Átomos e Criação",
+    "section": "Os átomos dos números",
+    "text": "Os átomos dos números\nOs números primos são tão importantes e misteriosos que guardam um segredo ainda maior…\nFoi descoberto e provado num teorema famoso que, de certa forma, os números primos são os átomos dos números!\n\n\n\n\n\nÉ o Teorema Fundamental da Aritmética. Ele diz basicamente que:\n\nTodo número natural maior que 1 ou é primo, ou pode ser escrito de forma única (sem levar em conta a ordem) como produto de números primos.\n\nÉ como se os números primos fossem os geradores de todos os outros números! Veja alguns exemplos:\n\\[30 = 2 \\times 3 \\times 5\\]\n\\[840 = 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 7\\]\n\\[77 = 7 \\times 11\\]\n\n\n\n\n\nNão importa a complexidade de um número — ele sempre será decomposto em uma “molécula” única e exclusiva de números primos. Nenhuma outra combinação funcionará."
+  },
+  {
+    "objectID": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#os-primos-são-infinitos",
+    "href": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#os-primos-são-infinitos",
+    "title": "Números Primos, Átomos e Criação",
+    "section": "Os primos são infinitos",
+    "text": "Os primos são infinitos\nMas quantos desses números anti sociais existem? Será que eles acabam em algum momento?\nEuclides, o famoso matemático grego, provou que não. Os primos são infinitos — sempre haverá um novo primo além de qualquer lista que você faça. A prova que ele usou é engenhosa e elegante, digna de um artigo próprio!\nE dois mil anos depois, esse mistério continua: os primos são infinitos, mas aparecem de forma aparentemente aleatória. Será que existe alguma ordem escondida nessa distribuição? Foi exatamente essa pergunta que intrigou Bernhard Riemann — ele queria encontrar uma fórmula precisa para contar quantos números primos existem abaixo de um determinado valor. Mas isso é tema para um próximo artigo!"
+  },
+  {
+    "objectID": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#primos-protegem-a-internet",
+    "href": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#primos-protegem-a-internet",
+    "title": "Números Primos, Átomos e Criação",
+    "section": "Primos protegem a internet",
+    "text": "Primos protegem a internet\nA história dos primos não termina na matemática pura. Na criptografia, o algoritmo RSA baseia-se na dificuldade de fatorar números inteiros grandes.\nO RSA funciona assim: multiplicam-se dois primos enormes para criar uma chave de segurança. Quebrar essa chave exigiria fatorar o resultado — e isso levaria anos, mesmo com computadores potentes.\n\n\n\n\n\nRiemann estava pensando em matemática pura, sem imaginar que um dia seus estudos protegeriam transações bancárias pela internet! E essas propriedades dos números primos foram descobertas — ninguém criou. Bem… Alguém criou."
+  },
+  {
+    "objectID": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#o-criador-criou",
+    "href": "fe-e-ciencia/numeros-primos-atomos-e-criacao.html#o-criador-criou",
+    "title": "Números Primos, Átomos e Criação",
+    "section": "O Criador criou",
+    "text": "O Criador criou\nDeus criou todos os números, suas propriedades e, em particular, os números primos. Essas propriedades podem nos revelar um pouco de quem é Deus.\nAlém disso, Ele deixou essas propriedades para que pudéssemos usá-las e aplicar em várias outras áreas do conhecimento — inclusive em criptografia, para garantir a ordem e a segurança de nossa sociedade.\n\n“A glória de Deus é ocultar certas coisas; tentar descobri-las é a glória dos reis.”\n— Provérbios 25:2\n\nOs números primos são infinitos — e nos remetem a um dos atributos invisíveis de Deus: um Deus infinito, eterno, que deixou os números, a natureza e a criação para que o conhecêssemos melhor.\n\n“Porque os atributos invisíveis de Deus, assim o seu eterno poder, como também a sua própria divindade, claramente se reconhecem, desde a criação do mundo, sendo percebidos por meio das coisas que foram criadas.”\n— Romanos 1:20"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Prof. Davi Rocha",
+    "section": "",
+    "text": "Sou professor de Matemática e Estatística desde 2010. Aqui eu explico matemática com calma, mostro como ela conversa com a fé e deixo jogos gratuitos para usar em casa, na igreja ou na sala de aula.\nComeçar pela Matemática Fácil Ver os jogos"
+  },
+  {
+    "objectID": "index.html#no-youtube",
+    "href": "index.html#no-youtube",
+    "title": "Prof. Davi Rocha",
+    "section": "🎥 No YouTube",
+    "text": "🎥 No YouTube\nMuitas aulas começaram como vídeos no canal. Na página Vídeos estão algumas delas, e o canal completo está no YouTube."
+  },
+  {
+    "objectID": "index.html#aulas-particulares",
+    "href": "index.html#aulas-particulares",
+    "title": "Prof. Davi Rocha",
+    "section": "📚 Aulas particulares",
+    "text": "📚 Aulas particulares\nMatemática, Estatística, Cálculo e programação em R e Python, presencial em São Paulo ou online.\nSaber mais sobre as aulas"
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html",
+    "href": "matematica/comparando-numeros-naturais.html",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "",
+    "text": "E aí, pessoal, tudo bem?\nVocê já parou para pensar quantas vezes por dia você compara números? No supermercado, quando olha qual produto está mais barato. No relógio, quando vê se ainda dá tempo de chegar. No placar do jogo, quando confere quem está ganhando.\nComparar números é uma das primeiras coisas que aprendemos em matemática, e também uma das mais usadas pelo resto da vida. Hoje vamos ver isso com calma, numa aula rapidinha, bem curtinha. Você vai gostar!"
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#uma-cesta-de-compras",
+    "href": "matematica/comparando-numeros-naturais.html#uma-cesta-de-compras",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Uma cesta de compras",
+    "text": "Uma cesta de compras\nImagine que, na cesta de compras do supermercado, temos os seguintes alimentos:\n\n10 maçãs\n5 peras\n2 abacaxis\n12 bananas\n12 ovos\n\n\n\n\n\n\nOlhando para essa cesta, dá para fazer várias comparações. Vamos uma por uma."
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#maior-que-o-sinal",
+    "href": "matematica/comparando-numeros-naturais.html#maior-que-o-sinal",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Maior que: o sinal >",
+    "text": "Maior que: o sinal &gt;\nVocê provavelmente vai concordar comigo que o número de maçãs é maior que o número de peras, não é verdade? Temos 10 maçãs e só 5 peras.\nMatematicamente, eu escrevo assim:\n\\[10 &gt; 5\\]\nE leio: “dez é maior que cinco”. Esse símbolo \\(&gt;\\) é o sinal de maior."
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#menor-que-o-sinal",
+    "href": "matematica/comparando-numeros-naturais.html#menor-que-o-sinal",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Menor que: o sinal <",
+    "text": "Menor que: o sinal &lt;\nVocê também vai concordar que o número de abacaxis é menor que o número de peras. São 2 abacaxis contra 5 peras.\nA representação matemática fica:\n\\[2 &lt; 5\\]\nE leio: “dois é menor que cinco”. Esse símbolo \\(&lt;\\) é o sinal de menor."
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#igual-o-sinal",
+    "href": "matematica/comparando-numeros-naturais.html#igual-o-sinal",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Igual: o sinal =",
+    "text": "Igual: o sinal =\nE as bananas e os ovos? Temos 12 de cada. O número de ovos é igual ao número de bananas:\n\\[12 = 12\\]\nEsses dois tracinhos horizontais, \\(=\\), formam o sinal de igual. Lemos: “doze é igual a doze”."
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#diferente-o-sinal",
+    "href": "matematica/comparando-numeros-naturais.html#diferente-o-sinal",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Diferente: o sinal ≠",
+    "text": "Diferente: o sinal ≠\nPor fim, o número de maçãs é diferente do número de bananas: 10 maçãs e 12 bananas. Como escrevo isso?\n\\[10 \\neq 12\\]\nRepare: é o sinal de igual cortado por um tracinho inclinado. O corte é justamente o “não”: não é igual, ou seja, diferente. Lemos: “dez é diferente de doze”.\nResumindo os quatro símbolos:\n\n\n\nSímbolo\nComo se lê\nExemplo da cesta\n\n\n\n\n\\(&gt;\\)\né maior que\n\\(10 &gt; 5\\) (maçãs e peras)\n\n\n\\(&lt;\\)\né menor que\n\\(2 &lt; 5\\) (abacaxis e peras)\n\n\n\\(=\\)\né igual a\n\\(12 = 12\\) (ovos e bananas)\n\n\n\\(\\neq\\)\né diferente de\n\\(10 \\neq 12\\) (maçãs e bananas)"
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#a-dica-do-7-e-do-4",
+    "href": "matematica/comparando-numeros-naturais.html#a-dica-do-7-e-do-4",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "A dica do 7 e do 4",
+    "text": "A dica do 7 e do 4\nO igual e o diferente as pessoas costumam guardar fácil. Mas o maior e o menor… esses dois são muito parecidos e confundem muita gente! Então tenho uma dica para você nunca mais esquecer.\n\nPegue o sinal de maior \\(&gt;\\) e coloque um traço em cima. Ele vira o número 7!\nPegue o sinal de menor \\(&lt;\\) e coloque um traço em pé, cortando ele. Ele vira o número 4!\n\n\n\n\n\n\nE qual é maior, 7 ou 4? O 7, claro! Então:\n\no sinal que vira 7 é o de maior (\\(&gt;\\));\no sinal que vira 4 é o de menor (\\(&lt;\\)).\n\nÉ só uma dica para ajudar a guardar, mas funciona que é uma beleza!\n\n\n\n\n\n\nDicaOutra forma de olhar\n\n\n\nRepare que o sinal sempre fica com a boca aberta para o número maior e com a ponta virada para o menor. Em \\(10 &gt; 5\\), a abertura está do lado do 10. Em \\(2 &lt; 5\\), a abertura está do lado do 5."
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#ordem-crescente-e-decrescente",
+    "href": "matematica/comparando-numeros-naturais.html#ordem-crescente-e-decrescente",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Ordem crescente e decrescente",
+    "text": "Ordem crescente e decrescente\nAgora vamos colocar em ordem os números que representam as quantidades da nossa cesta: 10, 5, 2, 12 e 12.\nUma forma bem visual de fazer isso é usar a reta numérica. Nela, quanto mais para a direita, maior o número:\n\n\n\n\n\nOrdem crescente é do menor para o maior. É só ler a reta da esquerda para a direita:\n\\[2 &lt; 5 &lt; 10 &lt; 12 = 12\\]\nTudo bem que o 12 aparece duas vezes (bananas e ovos). Quando dois números são iguais, eles ficam lado a lado, com o sinal de igual entre eles.\nOrdem decrescente é do maior para o menor. É só inverter:\n\\[12 = 12 &gt; 10 &gt; 5 &gt; 2\\]\nGuarde bem esses dois nomes, porque são importantíssimos em matemática:\n\ncrescente: do menor para o maior (o número vai crescendo);\ndecrescente: do maior para o menor (o número vai diminuindo)."
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#e-quando-os-números-são-grandes",
+    "href": "matematica/comparando-numeros-naturais.html#e-quando-os-números-são-grandes",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "E quando os números são grandes?",
+    "text": "E quando os números são grandes?\nCom 10 maçãs e 5 peras é fácil, a gente quase “vê” a quantidade. Mas e para comparar 243 com 134? Ou 39 com 1.520? Aí vale seguir dois passos.\nPasso 1: conte os algarismos. Entre números naturais, quem tem mais algarismos é maior.\n\n\\(39\\) tem 2 algarismos e \\(1.520\\) tem 4 algarismos. Logo, \\(39 &lt; 1.520\\).\n\nPasso 2: se tiverem a mesma quantidade de algarismos, compare da esquerda para a direita. O primeiro algarismo diferente decide.\n\n\\(243\\) e \\(134\\) têm 3 algarismos cada. Começando pela esquerda (as centenas): \\(2 &gt; 1\\). Pronto, já decidiu: \\(243 &gt; 134\\).\n\\(739\\) e \\(734\\): centenas iguais (\\(7 = 7\\)), dezenas iguais (\\(3 = 3\\)), unidades \\(9 &gt; 4\\). Então \\(739 &gt; 734\\).\n\nPor que funciona? Porque o algarismo da esquerda vale mais. No \\(243\\), o 2 vale 200; no \\(134\\), o 1 vale só 100. Mesmo que o resto do \\(134\\) fosse o maior possível, \\(199\\), ainda seria menor que \\(200\\)."
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#os-anos-também-são-números",
+    "href": "matematica/comparando-numeros-naturais.html#os-anos-também-são-números",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Os anos também são números!",
+    "text": "Os anos também são números!\nDatas também são números naturais, então também dá para comparar. Veja algumas datas históricas:\n\nDescobrimento do Brasil: 1500\nProclamação da República: 1889\nChegada do homem à Lua: 1969\nÚltima Copa do Mundo de futebol: 2022\n\n\n\n\n\n\nQuanto maior o ano, mais recente é o acontecimento. Como \\(2022 &gt; 1969 &gt; 1889 &gt; 1500\\), a Copa é a mais recente e o descobrimento é o mais antigo.\nE se eu quiser saber quantos anos se passaram do descobrimento até a Proclamação da República? Aí entra uma subtração:\n\\[1889 - 1500 = 389 \\text{ anos}\\]\nNão se preocupe, vamos ver soma e subtração com detalhes mais para frente. Mas eu sei que você já sabe fazer esse tipo de conta, então estou só adiantando!"
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#agora-é-com-você-exercícios",
+    "href": "matematica/comparando-numeros-naturais.html#agora-é-com-você-exercícios",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Agora é com você: exercícios",
+    "text": "Agora é com você: exercícios\nPara ver se você fixou, faça os exercícios abaixo. São bem tranquilos!\n1. Preencha com os sinais \\(&gt;\\), \\(&lt;\\) ou \\(=\\):\n\n\\(12\\) ___ \\(4\\)\n\\(25\\) ___ \\(65\\)\n\\(64\\) ___ \\(25\\)\n\\(243\\) ___ \\(134\\)\n\\(10\\) ___ \\(10\\)\n\\(39\\) ___ \\(1.520\\)\n\n2. Coloque os números abaixo em ordem crescente (do menor para o maior) e depois em ordem decrescente (do maior para o menor):\n\\[739 \\quad 44 \\quad 15 \\quad 3 \\quad 204 \\quad 83 \\quad 12\\]\n3. Com as datas históricas da seção anterior, responda:\n\nO que aconteceu primeiro: a chegada do homem à Lua ou o seu nascimento?\nQuantos anos depois do descobrimento do Brasil foi proclamada a República?\nQual é o acontecimento mais recente da lista?\n\n4. Escreva como se lê:\n\n\\(25\\)\n\\(207\\)\n\\(233\\)\n\\(90\\)\n\\(125\\)\n\n\n\n\n\n\n\nNotaGabarito (clique para abrir)\n\n\n\n\n\n1. a) \\(12 &gt; 4\\) b) \\(25 &lt; 65\\) c) \\(64 &gt; 25\\) d) \\(243 &gt; 134\\) e) \\(10 = 10\\) f) \\(39 &lt; 1.520\\)\n2. Crescente: \\(3 &lt; 12 &lt; 15 &lt; 44 &lt; 83 &lt; 204 &lt; 739\\) Decrescente: \\(739 &gt; 204 &gt; 83 &gt; 44 &gt; 15 &gt; 12 &gt; 3\\)\n3. a) Depende do seu ano de nascimento! Se você nasceu depois de 1969, a chegada à Lua veio primeiro. b) \\(1889 - 1500 = 389\\) anos. c) A última Copa do Mundo, em 2022.\n4. a) vinte e cinco b) duzentos e sete c) duzentos e trinta e três d) noventa e) cento e vinte e cinco"
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#a-aula-em-vídeo",
+    "href": "matematica/comparando-numeros-naturais.html#a-aula-em-vídeo",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "A aula em vídeo",
+    "text": "A aula em vídeo\nSe preferir ver a explicação no quadro, a aula está aqui:"
+  },
+  {
+    "objectID": "matematica/comparando-numeros-naturais.html#para-fechar",
+    "href": "matematica/comparando-numeros-naturais.html#para-fechar",
+    "title": "Comparando Números Naturais: maior, menor, igual ou diferente?",
+    "section": "Para fechar",
+    "text": "Para fechar\nComparar números parece simples, e é! Mas é um passo importante na sua caminhada para aprender matemática básica. A dificuldade vai aumentando aos poucos, conforme o conteúdo avança, de forma natural, sem forçar nada.\nFaça os exercícios, que você vai ganhando confiança. E não deixe as dúvidas passarem: deixe nos comentários do vídeo ou me mande uma mensagem. Vamos conversando!\nValeu, abraço e até a próxima!"
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html",
+    "href": "matematica/oferta-e-demanda-linear.html",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "",
+    "text": "E aí, pessoal, tudo bem?\nHoje vamos resolver um exercício que aparece no comecinho de quase todo curso de Administração, Economia, Contábeis e Marketing: oferta e demanda linear. É uma das aplicações mais clássicas da função do primeiro grau, aquela da reta, que a gente vê nos primeiros semestres da faculdade.\nUm combinado antes de começar: aqui o foco é a matemática. A parte de Economia, com todos os detalhes do mercado, fica para um curso da área. A gente vai pegar as funções, fazer as contas com calma e entender o que cada número quer dizer. Tranquilão? Então vamos lá!"
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#o-exercício",
+    "href": "matematica/oferta-e-demanda-linear.html#o-exercício",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "O exercício",
+    "text": "O exercício\nAs funções diárias de oferta e de demanda de um produto são:\n\\[O = -4 + 0{,}2p \\qquad \\text{e} \\qquad D = 27{,}5 - 0{,}25p\\]\nonde \\(p\\) é o preço do produto. Determine:\n\na quantidade demandada quando o preço é R$ 10,00;\no preço para que a quantidade ofertada seja igual a 50;\no ponto de equilíbrio do mercado."
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#antes-da-conta-o-que-é-oferta-e-o-que-é-demanda",
+    "href": "matematica/oferta-e-demanda-linear.html#antes-da-conta-o-que-é-oferta-e-o-que-é-demanda",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Antes da conta: o que é oferta e o que é demanda?",
+    "text": "Antes da conta: o que é oferta e o que é demanda?\nBem rapidinho, só para a gente saber do que está falando.\n\nDemanda (\\(D\\)) é o lado de quem compra. Ela mostra quantas unidades as pessoas querem comprar a cada preço. É uma intenção, um desejo de compra.\nOferta (\\(O\\)) é o lado de quem vende. Ela mostra quantas unidades os vendedores querem vender a cada preço. Também é uma intenção, um desejo de venda.\n\nRepare nos sinais na frente do \\(p\\):\n\nNa demanda aparece \\(-0{,}25p\\). O sinal é negativo: quanto mais caro, menos gente quer comprar. Faz sentido, né?\nNa oferta aparece \\(+0{,}2p\\). O sinal é positivo: quanto mais caro, mais os vendedores querem vender.\n\nEsses números na frente do \\(p\\) dizem quanto a quantidade muda quando o preço sobe R$ 1,00. Por exemplo, se o preço subir de R$ 10,00 para R$ 20,00 (10 reais a mais):\n\na demanda cai \\(0{,}25 \\times 10 = 2{,}5\\) unidades;\na oferta sobe \\(0{,}2 \\times 10 = 2\\) unidades."
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#item-a-a-demanda-quando-o-preço-é-r-1000",
+    "href": "matematica/oferta-e-demanda-linear.html#item-a-a-demanda-quando-o-preço-é-r-1000",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Item a: a demanda quando o preço é R$ 10,00",
+    "text": "Item a: a demanda quando o preço é R$ 10,00\nO enunciado deu o preço, \\(p = 10\\), e pediu a quantidade demandada. Então a gente pega a função da demanda e troca o \\(p\\) por 10:\n\\[D = 27{,}5 - 0{,}25p\\]\n\\[D = 27{,}5 - 0{,}25 \\cdot 10\\]\n\n\n\n\n\n\nAvisoCuidado com a ordem das operações!\n\n\n\nAqui é onde muita gente erra. Tem gente que faz primeiro a subtração, \\(27{,}5 - 0{,}25 = 27{,}25\\), e depois multiplica por 10. Dá \\(272{,}5\\), uma resposta bem longe da certa.\nA multiplicação vem antes da subtração. O \\(0{,}25\\) está grudado no 10, então primeiro fazemos \\(0{,}25 \\cdot 10\\), e só depois subtraímos.\n\n\nFazendo na ordem certa:\n\\[0{,}25 \\cdot 10 = 2{,}5\\]\n\\[D = 27{,}5 - 2{,}5\\]\n\\[D = 25\\]\nQuando o preço é R$ 10,00, as pessoas querem comprar 25 unidades por dia. Lindo!"
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#item-b-o-preço-para-a-oferta-ser-50",
+    "href": "matematica/oferta-e-demanda-linear.html#item-b-o-preço-para-a-oferta-ser-50",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Item b: o preço para a oferta ser 50",
+    "text": "Item b: o preço para a oferta ser 50\nAgora atenção na leitura do enunciado, porque o raciocínio se inverte.\nNo item a, o exercício deu o preço e pediu a quantidade. Aqui ele dá a quantidade ofertada, \\(O = 50\\), e pede o preço. Então o 50 entra no lugar do \\(O\\), e o \\(p\\) vira a nossa incógnita.\n\n\n\n\n\n\nAvisoLeia com calma o que foi dado e o que foi pedido\n\n\n\nSe a gente colocar o 50 no lugar do \\(p\\), a conta sai assim: \\(O = -4 + 0{,}2 \\cdot 50 = 6\\). A conta está certinha, só que responde outra pergunta: “quanto se oferta quando o preço é 50?”. O exercício quer o caminho de volta.\n\n\nMontando a equação:\n\\[O = -4 + 0{,}2p\\]\n\\[50 = -4 + 0{,}2p\\]\nPara deixar o \\(p\\) sozinho, eu gosto de pensar na equação como uma balança de dois pratos em equilíbrio. O lado esquerdo do sinal de igual é um prato, o lado direito é o outro, e os dois pesam a mesma coisa.\nSe eu coloco 4 quilos num prato, a balança só continua equilibrada se eu colocar 4 quilos no outro também. Se eu divido o peso de um prato pela metade, tenho que dividir o outro pela metade. Então a regra é uma só: o que eu faço de um lado, eu faço do outro. Somando, subtraindo, multiplicando ou dividindo os dois lados pelo mesmo número, a igualdade continua valendo.\nPrimeiro, queremos sumir com o \\(-4\\). Então somamos 4 dos dois lados:\n\\[50 + 4 = -4 + 0{,}2p + 4\\]\nDo lado direito, \\(-4 + 4 = 0\\), e o \\(-4\\) some:\n\\[54 = 0{,}2p\\]\nAgora o \\(0{,}2\\) está multiplicando o \\(p\\). Então dividimos os dois lados por 0,2:\n\\[\\frac{54}{0{,}2} = \\frac{0{,}2p}{0{,}2}\\]\nDo lado direito, \\(\\frac{0{,}2}{0{,}2} = 1\\), e fica só o \\(p\\):\n\\[p = \\frac{54}{0{,}2}\\]\nDividir por número decimal assusta um pouco, mas tem um truque: multiplicamos em cima e embaixo por 10, e o decimal some.\n\\[p = \\frac{54 \\times 10}{0{,}2 \\times 10} = \\frac{540}{2} = 270\\]\nPara os vendedores quererem colocar 50 unidades por dia no mercado, o preço precisa ser R$ 270,00.\nVamos conferir? É só voltar na função: \\(O = -4 + 0{,}2 \\cdot 270 = -4 + 54 = 50\\). Bateu!\n\n\n\n\n\n\nNotaEquação é equilíbrio\n\n\n\nA palavra equação vem do latim aequare, que quer dizer igualar. Toda equação diz que duas coisas valem o mesmo, e é por isso que a ideia da balança funciona tão bem.\nQuem estuda Contabilidade conhece outra equação famosa de equilíbrio, a equação patrimonial:\n\\[\\text{Ativo} = \\text{Passivo} + \\text{Patrimônio Líquido}\\]\nSe a empresa compra uma máquina de R$ 5.000,00 a prazo, o Ativo aumenta R$ 5.000,00, e o Passivo (a dívida) também aumenta R$ 5.000,00. Mexeu de um lado, mexe do outro, e o balanço continua fechando.\nVocê já deve ter ouvido falar em “passar para o outro lado com o sinal trocado”. Isso é um atalho dessa mesma conta: quando somamos 4 dos dois lados, o \\(-4\\) some da direita e o \\(+4\\) aparece na esquerda, e parece que ele “passou somando”. Pode usar o atalho, mas o que está acontecendo de verdade é a operação feita dos dois lados. Quem entende isso não se confunde na hora de saber se “passa dividindo” ou “passa multiplicando”."
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#item-c-o-ponto-de-equilíbrio",
+    "href": "matematica/oferta-e-demanda-linear.html#item-c-o-ponto-de-equilíbrio",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Item c: o ponto de equilíbrio",
+    "text": "Item c: o ponto de equilíbrio\nO ponto de equilíbrio é o preço em que a quantidade que as pessoas querem comprar é igual à quantidade que os vendedores querem vender. Ou seja, é o preço em que:\n\\[O = D\\]\nEntão a gente iguala as duas funções:\n\\[-4 + 0{,}2p = 27{,}5 - 0{,}25p\\]\nAgora é uma equação do primeiro grau com o \\(p\\) dos dois lados. Vamos juntar o que tem \\(p\\) do lado esquerdo e os números do lado direito, sempre fazendo a mesma operação dos dois lados.\nPrimeiro, para sumir com o \\(-0{,}25p\\) da direita, somamos \\(0{,}25p\\) dos dois lados:\n\\[-4 + 0{,}2p + 0{,}25p = 27{,}5 - 0{,}25p + 0{,}25p\\]\n\\[-4 + 0{,}45p = 27{,}5\\]\nDepois, para sumir com o \\(-4\\) da esquerda, somamos 4 dos dois lados:\n\\[-4 + 0{,}45p + 4 = 27{,}5 + 4\\]\n\\[0{,}45p = 31{,}5\\]\nPor fim, o \\(0{,}45\\) está multiplicando o \\(p\\), então dividimos os dois lados por 0,45:\n\\[\\frac{0{,}45p}{0{,}45} = \\frac{31{,}5}{0{,}45}\\]\n\\[p = \\frac{31{,}5}{0{,}45}\\]\nMesmo truque de antes. Aqui o \\(0{,}45\\) tem duas casas decimais, então multiplicamos em cima e embaixo por 100:\n\\[p = \\frac{31{,}5 \\times 100}{0{,}45 \\times 100} = \\frac{3150}{45} = 70\\]\nSe quiser conferir a divisão: \\(45 \\times 70 = 3150\\).\nO preço de equilíbrio é R$ 70,00. Mas o exercício pediu o ponto de equilíbrio, que tem duas coordenadas: o preço e a quantidade. Falta a quantidade!\nPara achá-la, colocamos \\(p = 70\\) em qualquer uma das duas funções. Vou fazer nas duas, porque assim a gente já confere:\n\\[O = -4 + 0{,}2 \\cdot 70 = -4 + 14 = 10\\]\n\\[D = 27{,}5 - 0{,}25 \\cdot 70 = 27{,}5 - 17{,}5 = 10\\]\nDeu 10 nas duas, como tinha que dar. A quantidade de equilíbrio é de 10 unidades por dia.\n\n\n\n\n\n\nDicaResposta do item c\n\n\n\nO ponto de equilíbrio do mercado é preço de R$ 70,00 e quantidade de 10 unidades por dia. Nesse preço, quem quer comprar e quem quer vender estão pedindo a mesma quantidade."
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#vendo-no-gráfico",
+    "href": "matematica/oferta-e-demanda-linear.html#vendo-no-gráfico",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Vendo no gráfico",
+    "text": "Vendo no gráfico\nNo vídeo eu deixei o gráfico para outra aula, mas aqui no texto dá para colocar. Cada função do primeiro grau é uma reta. O ponto de equilíbrio é justamente onde as duas retas se cruzam:\n\n\n\n\n\nRepare que o gráfico mostra tudo o que a gente calculou:\n\nno preço 10, a reta da demanda está na altura 25 (item a);\nas retas se encontram no preço 70, na altura 10 (item c).\n\nE dá para ver mais uma coisa. À esquerda do equilíbrio, com o preço baixo, a reta da demanda fica acima da oferta: as pessoas querem comprar mais do que os vendedores querem vender. À direita, com o preço alto, acontece o contrário. O equilíbrio é o único preço em que as duas vontades se encontram.\n\n\n\n\n\n\nNotaCuriosidade: onde as funções fazem sentido\n\n\n\nQuantidade negativa não existe na vida real, então cada função só vale num pedaço:\n\na oferta \\(O = -4 + 0{,}2p\\) só fica positiva a partir de \\(p = 20\\) (porque \\(-4 + 0{,}2 \\cdot 20 = 0\\));\na demanda \\(D = 27{,}5 - 0{,}25p\\) chega a zero em \\(p = 110\\) (porque \\(27{,}5 - 0{,}25 \\cdot 110 = 0\\)).\n\nPor isso, no gráfico, cada reta começa ou termina no eixo. E olha que interessante: no item b, com o preço de R$ 270,00, a demanda daria \\(27{,}5 - 0{,}25 \\cdot 270 = -40\\). Nesse preço os vendedores querem vender 50 unidades, mas ninguém mais quer comprar! O item b olha só para o lado de quem vende."
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#dá-para-ter-uma-fórmula",
+    "href": "matematica/oferta-e-demanda-linear.html#dá-para-ter-uma-fórmula",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Dá para ter uma fórmula?",
+    "text": "Dá para ter uma fórmula?\nDá sim. Se a oferta for \\(O = a + bp\\) e a demanda for \\(D = c - dp\\), igualamos as duas:\n\\[a + bp = c - dp\\]\nSomando \\(dp\\) dos dois lados e subtraindo \\(a\\) dos dois lados:\n\\[bp + dp = c - a\\]\n\\[(b + d)\\,p = c - a\\]\nE dividindo os dois lados por \\((b + d)\\):\n\\[p = \\frac{c - a}{b + d}\\]\nNo nosso exercício, \\(a = -4\\), \\(b = 0{,}2\\), \\(c = 27{,}5\\) e \\(d = 0{,}25\\):\n\\[p = \\frac{27{,}5 - (-4)}{0{,}2 + 0{,}25} = \\frac{31{,}5}{0{,}45} = 70\\]\nMesma conta que fizemos no item c, só que escrita de uma vez. Mas cuidado: fórmula decorada a gente esquece. O caminho de igualar as funções e isolar o \\(p\\) funciona sempre, então treine ele primeiro.\n\n\n\n\n\n\nDica💻 Quer conferir no computador?\n\n\n\nCom poucas linhas de Python você confere os três itens:\ndef oferta(p):\n    return -4 + 0.2 * p\n\ndef demanda(p):\n    return 27.5 - 0.25 * p\n\n# item a: demanda quando p = 10\nprint(\"a)\", demanda(10))              # 25.0\n\n# item b: preço para a oferta ser 50  -&gt;  -4 + 0,2p = 50\nprint(\"b)\", (50 + 4) / 0.2)           # 270.0\n\n# item c: equilíbrio  -&gt;  p = (c - a) / (b + d)\np_eq = (27.5 - (-4)) / (0.2 + 0.25)\nprint(\"c)\", p_eq, oferta(p_eq), demanda(p_eq))   # 70.0 10.0 10.0"
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#agora-é-com-você-exercícios",
+    "href": "matematica/oferta-e-demanda-linear.html#agora-é-com-você-exercícios",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Agora é com você: exercícios",
+    "text": "Agora é com você: exercícios\n1. Usando as mesmas funções do exemplo (\\(O = -4 + 0{,}2p\\) e \\(D = 27{,}5 - 0{,}25p\\)), determine:\n\na quantidade demandada quando o preço é R$ 30,00;\na quantidade ofertada quando o preço é R$ 50,00;\no preço para que a quantidade demandada seja 15;\nno preço de R$ 50,00, as pessoas querem comprar mais ou menos do que os vendedores querem vender?\n\n2. Em outro mercado, as funções diárias são \\(O = -10 + 0{,}5p\\) e \\(D = 50 - p\\). Encontre o ponto de equilíbrio.\n\n\n\n\n\n\nNotaGabarito (clique para abrir)\n\n\n\n\n\n1. a) \\(D = 27{,}5 - 0{,}25 \\cdot 30 = 27{,}5 - 7{,}5 = 20\\) unidades. b) \\(O = -4 + 0{,}2 \\cdot 50 = -4 + 10 = 6\\) unidades. c) \\(15 = 27{,}5 - 0{,}25p\\). Somando \\(0{,}25p\\) dos dois lados e subtraindo 15 dos dois lados: \\(0{,}25p = 12{,}5\\). Dividindo os dois lados por \\(0{,}25\\): \\(p = \\frac{12{,}5}{0{,}25} = \\frac{1250}{25} = 50\\). O preço é R$ 50,00. d) Querem comprar mais: no preço 50 a demanda é 15 e a oferta é 6. O preço está abaixo do equilíbrio (70), então falta produto.\n2. \\(-10 + 0{,}5p = 50 - p\\). Somando \\(p\\) dos dois lados e somando 10 dos dois lados: \\(1{,}5p = 60\\). Dividindo os dois lados por \\(1{,}5\\): \\(p = \\frac{60}{1{,}5} = \\frac{600}{15} = 40\\). Quantidade: \\(O = -10 + 0{,}5 \\cdot 40 = 10\\) e \\(D = 50 - 40 = 10\\). Ponto de equilíbrio: preço R$ 40,00 e quantidade 10 unidades."
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#a-aula-em-vídeo",
+    "href": "matematica/oferta-e-demanda-linear.html#a-aula-em-vídeo",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "A aula em vídeo",
+    "text": "A aula em vídeo\nEsse exercício está resolvido no quadro, passo a passo, numa das aulas mais procuradas do meu canal. Se preferir ver a explicação em vídeo, está aqui:"
+  },
+  {
+    "objectID": "matematica/oferta-e-demanda-linear.html#para-fechar",
+    "href": "matematica/oferta-e-demanda-linear.html#para-fechar",
+    "title": "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo",
+    "section": "Para fechar",
+    "text": "Para fechar\nRecapitulando o que a gente fez:\n\nItem a: o enunciado deu o preço, então trocamos o \\(p\\) na função e respeitamos a ordem das operações: \\(D = 25\\).\nItem b: o enunciado deu a quantidade, então montamos a equação e isolamos o \\(p\\): \\(p = 270\\).\nItem c: igualamos oferta e demanda, achamos o preço de equilíbrio (\\(p = 70\\)) e voltamos numa das funções para achar a quantidade (\\(10\\) unidades).\n\nCom esses três movimentos você resolve a grande maioria dos exercícios de oferta e demanda linear. Faça os exercícios aí em cima, que você vai pegando o jeito. E se ficar alguma dúvida, deixe nos comentários do vídeo ou me mande uma mensagem. Vamos conversando!\nValeu, abraço e até a próxima!"
+  }
+]

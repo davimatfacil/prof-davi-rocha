@@ -1,0 +1,231 @@
+---
+title: "Comparando Números Naturais: maior, menor, igual ou diferente?"
+author: "prof. Davi Rocha"
+date: "2026-05-18"
+lang: pt-BR
+---
+
+E aí, pessoal, tudo bem?
+
+Você já parou para pensar quantas vezes por dia você **compara números**? No supermercado, quando olha qual produto está mais barato. No relógio, quando vê se ainda dá tempo de chegar. No placar do jogo, quando confere quem está ganhando.
+
+Comparar números é uma das primeiras coisas que aprendemos em matemática, e também uma das mais usadas pelo resto da vida. Hoje vamos ver isso com calma, numa aula rapidinha, bem curtinha. Você vai gostar!
+
+---
+
+## Uma cesta de compras
+
+Imagine que, na cesta de compras do supermercado, temos os seguintes alimentos:
+
+- **10** maçãs
+- **5** peras
+- **2** abacaxis
+- **12** bananas
+- **12** ovos
+
+![](imagens/comparando_cesta.png){fig-align="center" width="90%"}
+
+Olhando para essa cesta, dá para fazer várias comparações. Vamos uma por uma.
+
+---
+
+## Maior que: o sinal >
+
+Você provavelmente vai concordar comigo que o número de maçãs é **maior** que o número de peras, não é verdade? Temos 10 maçãs e só 5 peras.
+
+Matematicamente, eu escrevo assim:
+
+$$10 > 5$$
+
+E leio: **"dez é maior que cinco"**. Esse símbolo $>$ é o **sinal de maior**.
+
+---
+
+## Menor que: o sinal <
+
+Você também vai concordar que o número de abacaxis é **menor** que o número de peras. São 2 abacaxis contra 5 peras.
+
+A representação matemática fica:
+
+$$2 < 5$$
+
+E leio: **"dois é menor que cinco"**. Esse símbolo $<$ é o **sinal de menor**.
+
+---
+
+## Igual: o sinal =
+
+E as bananas e os ovos? Temos 12 de cada. O número de ovos é **igual** ao número de bananas:
+
+$$12 = 12$$
+
+Esses dois tracinhos horizontais, $=$, formam o **sinal de igual**. Lemos: **"doze é igual a doze"**.
+
+---
+
+## Diferente: o sinal ≠
+
+Por fim, o número de maçãs é **diferente** do número de bananas: 10 maçãs e 12 bananas. Como escrevo isso?
+
+$$10 \neq 12$$
+
+Repare: é o sinal de igual **cortado** por um tracinho inclinado. O corte é justamente o "não": **não é igual**, ou seja, **diferente**. Lemos: **"dez é diferente de doze"**.
+
+Resumindo os quatro símbolos:
+
+| Símbolo | Como se lê | Exemplo da cesta |
+|:---:|:---|:---:|
+| $>$ | é maior que | $10 > 5$ (maçãs e peras) |
+| $<$ | é menor que | $2 < 5$ (abacaxis e peras) |
+| $=$ | é igual a | $12 = 12$ (ovos e bananas) |
+| $\neq$ | é diferente de | $10 \neq 12$ (maçãs e bananas) |
+
+---
+
+## A dica do 7 e do 4
+
+O igual e o diferente as pessoas costumam guardar fácil. Mas o **maior** e o **menor**... esses dois são muito parecidos e confundem muita gente! Então tenho uma dica para você nunca mais esquecer.
+
+- Pegue o **sinal de maior** $>$ e coloque um **traço em cima**. Ele vira o número **7**!
+- Pegue o **sinal de menor** $<$ e coloque um **traço em pé**, cortando ele. Ele vira o número **4**!
+
+![](imagens/comparando_dica_7_e_4.png){fig-align="center" width="85%"}
+
+E qual é maior, 7 ou 4? O **7**, claro! Então:
+
+- o sinal que vira **7** é o de **maior** ($>$);
+- o sinal que vira **4** é o de **menor** ($<$).
+
+É só uma dica para ajudar a guardar, mas funciona que é uma beleza!
+
+::: {.callout-tip}
+## Outra forma de olhar
+Repare que o sinal sempre fica com a **boca aberta para o número maior** e com a **ponta virada para o menor**. Em $10 > 5$, a abertura está do lado do 10. Em $2 < 5$, a abertura está do lado do 5.
+:::
+
+---
+
+## Ordem crescente e decrescente
+
+Agora vamos colocar em ordem os números que representam as quantidades da nossa cesta: 10, 5, 2, 12 e 12.
+
+Uma forma bem visual de fazer isso é usar a **reta numérica**. Nela, quanto mais para a direita, maior o número:
+
+![](imagens/comparando_reta.png){fig-align="center" width="100%"}
+
+**Ordem crescente** é do **menor para o maior**. É só ler a reta da esquerda para a direita:
+
+$$2 < 5 < 10 < 12 = 12$$
+
+Tudo bem que o 12 aparece duas vezes (bananas e ovos). Quando dois números são iguais, eles ficam lado a lado, com o sinal de igual entre eles.
+
+**Ordem decrescente** é do **maior para o menor**. É só inverter:
+
+$$12 = 12 > 10 > 5 > 2$$
+
+Guarde bem esses dois nomes, porque são importantíssimos em matemática:
+
+- **crescente:** do menor para o maior (o número vai **crescendo**);
+- **decrescente:** do maior para o menor (o número vai **diminuindo**).
+
+---
+
+## E quando os números são grandes?
+
+Com 10 maçãs e 5 peras é fácil, a gente quase "vê" a quantidade. Mas e para comparar 243 com 134? Ou 39 com 1.520? Aí vale seguir dois passos.
+
+**Passo 1: conte os algarismos.** Entre números naturais, quem tem **mais algarismos é maior**.
+
+- $39$ tem 2 algarismos e $1.520$ tem 4 algarismos. Logo, $39 < 1.520$.
+
+**Passo 2: se tiverem a mesma quantidade de algarismos, compare da esquerda para a direita.** O primeiro algarismo diferente decide.
+
+- $243$ e $134$ têm 3 algarismos cada. Começando pela esquerda (as centenas): $2 > 1$. Pronto, já decidiu: $243 > 134$.
+- $739$ e $734$: centenas iguais ($7 = 7$), dezenas iguais ($3 = 3$), unidades $9 > 4$. Então $739 > 734$.
+
+Por que funciona? Porque o algarismo da esquerda vale mais. No $243$, o 2 vale **200**; no $134$, o 1 vale só **100**. Mesmo que o resto do $134$ fosse o maior possível, $199$, ainda seria menor que $200$.
+
+---
+
+## Os anos também são números!
+
+Datas também são números naturais, então também dá para comparar. Veja algumas datas históricas:
+
+- Descobrimento do Brasil: **1500**
+- Proclamação da República: **1889**
+- Chegada do homem à Lua: **1969**
+- Última Copa do Mundo de futebol: **2022**
+
+![](imagens/comparando_linha_do_tempo.png){fig-align="center" width="100%"}
+
+Quanto **maior** o ano, mais **recente** é o acontecimento. Como $2022 > 1969 > 1889 > 1500$, a Copa é a mais recente e o descobrimento é o mais antigo.
+
+E se eu quiser saber quantos anos se passaram do descobrimento até a Proclamação da República? Aí entra uma subtração:
+
+$$1889 - 1500 = 389 \text{ anos}$$
+
+Não se preocupe, vamos ver soma e subtração com detalhes mais para frente. Mas eu sei que você já sabe fazer esse tipo de conta, então estou só adiantando!
+
+---
+
+## Agora é com você: exercícios
+
+Para ver se você fixou, faça os exercícios abaixo. São bem tranquilos!
+
+**1. Preencha com os sinais $>$, $<$ ou $=$:**
+
+a) $12$ ___ $4$
+b) $25$ ___ $65$
+c) $64$ ___ $25$
+d) $243$ ___ $134$
+e) $10$ ___ $10$
+f) $39$ ___ $1.520$
+
+**2. Coloque os números abaixo em ordem crescente (do menor para o maior) e depois em ordem decrescente (do maior para o menor):**
+
+$$739 \quad 44 \quad 15 \quad 3 \quad 204 \quad 83 \quad 12$$
+
+**3. Com as datas históricas da seção anterior, responda:**
+
+a) O que aconteceu primeiro: a chegada do homem à Lua ou o seu nascimento?
+b) Quantos anos depois do descobrimento do Brasil foi proclamada a República?
+c) Qual é o acontecimento mais recente da lista?
+
+**4. Escreva como se lê:**
+
+a) $25$
+b) $207$
+c) $233$
+d) $90$
+e) $125$
+
+::: {.callout-note collapse="true"}
+## Gabarito (clique para abrir)
+
+**1.** a) $12 > 4$ b) $25 < 65$ c) $64 > 25$ d) $243 > 134$ e) $10 = 10$ f) $39 < 1.520$
+
+**2.** Crescente: $3 < 12 < 15 < 44 < 83 < 204 < 739$
+Decrescente: $739 > 204 > 83 > 44 > 15 > 12 > 3$
+
+**3.** a) Depende do seu ano de nascimento! Se você nasceu depois de 1969, a chegada à Lua veio primeiro. b) $1889 - 1500 = 389$ anos. c) A última Copa do Mundo, em 2022.
+
+**4.** a) vinte e cinco b) duzentos e sete c) duzentos e trinta e três d) noventa e) cento e vinte e cinco
+:::
+
+---
+
+## A aula em vídeo
+
+Se preferir ver a explicação no quadro, a aula está aqui:
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/ng8s2lVNOzs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+---
+
+## Para fechar
+
+Comparar números parece simples, e é! Mas é um passo importante na sua caminhada para aprender matemática básica. A dificuldade vai aumentando aos poucos, conforme o conteúdo avança, de forma natural, sem forçar nada.
+
+Faça os exercícios, que você vai ganhando confiança. E não deixe as dúvidas passarem: deixe nos comentários do vídeo ou [me mande uma mensagem](../contato.html). Vamos conversando!
+
+Valeu, abraço e até a próxima!

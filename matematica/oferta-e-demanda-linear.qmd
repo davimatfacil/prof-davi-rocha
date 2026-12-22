@@ -1,0 +1,311 @@
+---
+title: "Oferta e Demanda Linear: o ponto de equilíbrio passo a passo"
+author: "prof. Davi Rocha"
+date: "2026-03-18"
+lang: pt-BR
+---
+
+E aí, pessoal, tudo bem?
+
+Hoje vamos resolver um exercício que aparece no comecinho de quase todo curso de Administração, Economia, Contábeis e Marketing: **oferta e demanda linear**. É uma das aplicações mais clássicas da **função do primeiro grau**, aquela da reta, que a gente vê nos primeiros semestres da faculdade.
+
+Um combinado antes de começar: aqui o foco é a **matemática**. A parte de Economia, com todos os detalhes do mercado, fica para um curso da área. A gente vai pegar as funções, fazer as contas com calma e entender o que cada número quer dizer. Tranquilão? Então vamos lá!
+
+---
+
+## O exercício
+
+As funções **diárias** de oferta e de demanda de um produto são:
+
+$$O = -4 + 0{,}2p \qquad \text{e} \qquad D = 27{,}5 - 0{,}25p$$
+
+onde $p$ é o **preço** do produto. Determine:
+
+a) a quantidade demandada quando o preço é R\$ 10,00;
+
+b) o preço para que a quantidade ofertada seja igual a 50;
+
+c) o ponto de equilíbrio do mercado.
+
+---
+
+## Antes da conta: o que é oferta e o que é demanda?
+
+Bem rapidinho, só para a gente saber do que está falando.
+
+- **Demanda** ($D$) é o lado de quem **compra**. Ela mostra quantas unidades as pessoas **querem** comprar a cada preço. É uma intenção, um desejo de compra.
+- **Oferta** ($O$) é o lado de quem **vende**. Ela mostra quantas unidades os vendedores **querem** vender a cada preço. Também é uma intenção, um desejo de venda.
+
+Repare nos sinais na frente do $p$:
+
+- Na demanda aparece $-0{,}25p$. O sinal é **negativo**: quanto **mais caro**, **menos** gente quer comprar. Faz sentido, né?
+- Na oferta aparece $+0{,}2p$. O sinal é **positivo**: quanto **mais caro**, **mais** os vendedores querem vender.
+
+Esses números na frente do $p$ dizem quanto a quantidade muda quando o preço sobe R\$ 1,00. Por exemplo, se o preço subir de R\$ 10,00 para R\$ 20,00 (10 reais a mais):
+
+- a demanda cai $0{,}25 \times 10 = 2{,}5$ unidades;
+- a oferta sobe $0{,}2 \times 10 = 2$ unidades.
+
+---
+
+## Item a: a demanda quando o preço é R\$ 10,00
+
+O enunciado deu o **preço**, $p = 10$, e pediu a **quantidade demandada**. Então a gente pega a função da demanda e troca o $p$ por 10:
+
+$$D = 27{,}5 - 0{,}25p$$
+
+$$D = 27{,}5 - 0{,}25 \cdot 10$$
+
+::: {.callout-warning}
+## Cuidado com a ordem das operações!
+Aqui é onde muita gente erra. Tem gente que faz primeiro a subtração, $27{,}5 - 0{,}25 = 27{,}25$, e depois multiplica por 10. Dá $272{,}5$, uma resposta bem longe da certa.
+
+A **multiplicação vem antes da subtração**. O $0{,}25$ está grudado no 10, então primeiro fazemos $0{,}25 \cdot 10$, e só depois subtraímos.
+:::
+
+Fazendo na ordem certa:
+
+$$0{,}25 \cdot 10 = 2{,}5$$
+
+$$D = 27{,}5 - 2{,}5$$
+
+$$D = 25$$
+
+Quando o preço é R\$ 10,00, as pessoas querem comprar **25 unidades** por dia. Lindo!
+
+---
+
+## Item b: o preço para a oferta ser 50
+
+Agora atenção na **leitura do enunciado**, porque o raciocínio se inverte.
+
+No item a, o exercício deu o preço e pediu a quantidade. Aqui ele dá a **quantidade ofertada**, $O = 50$, e pede o **preço**. Então o 50 entra no lugar do $O$, e o $p$ vira a nossa incógnita.
+
+::: {.callout-warning}
+## Leia com calma o que foi dado e o que foi pedido
+Se a gente colocar o 50 no lugar do $p$, a conta sai assim: $O = -4 + 0{,}2 \cdot 50 = 6$. A conta está certinha, só que responde outra pergunta: "quanto se oferta quando o preço é 50?". O exercício quer o caminho de volta.
+:::
+
+Montando a equação:
+
+$$O = -4 + 0{,}2p$$
+
+$$50 = -4 + 0{,}2p$$
+
+Para deixar o $p$ sozinho, eu gosto de pensar na equação como uma **balança de dois pratos em equilíbrio**. O lado esquerdo do sinal de igual é um prato, o lado direito é o outro, e os dois pesam a mesma coisa.
+
+Se eu coloco 4 quilos num prato, a balança só continua equilibrada se eu colocar 4 quilos no outro também. Se eu divido o peso de um prato pela metade, tenho que dividir o outro pela metade. Então a regra é uma só: **o que eu faço de um lado, eu faço do outro**. Somando, subtraindo, multiplicando ou dividindo os dois lados pelo mesmo número, a igualdade continua valendo.
+
+Primeiro, queremos sumir com o $-4$. Então **somamos 4 dos dois lados**:
+
+$$50 + 4 = -4 + 0{,}2p + 4$$
+
+Do lado direito, $-4 + 4 = 0$, e o $-4$ some:
+
+$$54 = 0{,}2p$$
+
+Agora o $0{,}2$ está multiplicando o $p$. Então **dividimos os dois lados por 0,2**:
+
+$$\frac{54}{0{,}2} = \frac{0{,}2p}{0{,}2}$$
+
+Do lado direito, $\frac{0{,}2}{0{,}2} = 1$, e fica só o $p$:
+
+$$p = \frac{54}{0{,}2}$$
+
+Dividir por número decimal assusta um pouco, mas tem um truque: multiplicamos em cima e embaixo por 10, e o decimal some.
+
+$$p = \frac{54 \times 10}{0{,}2 \times 10} = \frac{540}{2} = 270$$
+
+Para os vendedores quererem colocar **50 unidades** por dia no mercado, o preço precisa ser **R\$ 270,00**.
+
+Vamos conferir? É só voltar na função: $O = -4 + 0{,}2 \cdot 270 = -4 + 54 = 50$. Bateu!
+
+::: {.callout-note}
+## Equação é equilíbrio
+A palavra **equação** vem do latim *aequare*, que quer dizer **igualar**. Toda equação diz que duas coisas valem o mesmo, e é por isso que a ideia da balança funciona tão bem.
+
+Quem estuda Contabilidade conhece outra equação famosa de equilíbrio, a **equação patrimonial**:
+
+$$\text{Ativo} = \text{Passivo} + \text{Patrimônio Líquido}$$
+
+Se a empresa compra uma máquina de R\$ 5.000,00 a prazo, o Ativo aumenta R\$ 5.000,00, e o Passivo (a dívida) também aumenta R\$ 5.000,00. Mexeu de um lado, mexe do outro, e o balanço continua fechando.
+
+Você já deve ter ouvido falar em "passar para o outro lado com o sinal trocado". Isso é um **atalho** dessa mesma conta: quando somamos 4 dos dois lados, o $-4$ some da direita e o $+4$ aparece na esquerda, e parece que ele "passou somando". Pode usar o atalho, mas o que está acontecendo de verdade é a operação feita dos dois lados. Quem entende isso não se confunde na hora de saber se "passa dividindo" ou "passa multiplicando".
+:::
+
+---
+
+## Item c: o ponto de equilíbrio
+
+O **ponto de equilíbrio** é o preço em que a quantidade que as pessoas querem **comprar** é igual à quantidade que os vendedores querem **vender**. Ou seja, é o preço em que:
+
+$$O = D$$
+
+Então a gente iguala as duas funções:
+
+$$-4 + 0{,}2p = 27{,}5 - 0{,}25p$$
+
+Agora é uma equação do primeiro grau com o $p$ dos dois lados. Vamos juntar o que tem $p$ do lado esquerdo e os números do lado direito, sempre fazendo **a mesma operação dos dois lados**.
+
+Primeiro, para sumir com o $-0{,}25p$ da direita, **somamos $0{,}25p$ dos dois lados**:
+
+$$-4 + 0{,}2p + 0{,}25p = 27{,}5 - 0{,}25p + 0{,}25p$$
+
+$$-4 + 0{,}45p = 27{,}5$$
+
+Depois, para sumir com o $-4$ da esquerda, **somamos 4 dos dois lados**:
+
+$$-4 + 0{,}45p + 4 = 27{,}5 + 4$$
+
+$$0{,}45p = 31{,}5$$
+
+Por fim, o $0{,}45$ está multiplicando o $p$, então **dividimos os dois lados por 0,45**:
+
+$$\frac{0{,}45p}{0{,}45} = \frac{31{,}5}{0{,}45}$$
+
+$$p = \frac{31{,}5}{0{,}45}$$
+
+Mesmo truque de antes. Aqui o $0{,}45$ tem duas casas decimais, então multiplicamos em cima e embaixo por **100**:
+
+$$p = \frac{31{,}5 \times 100}{0{,}45 \times 100} = \frac{3150}{45} = 70$$
+
+Se quiser conferir a divisão: $45 \times 70 = 3150$.
+
+O **preço de equilíbrio** é **R\$ 70,00**. Mas o exercício pediu o **ponto** de equilíbrio, que tem duas coordenadas: o preço **e** a quantidade. Falta a quantidade!
+
+Para achá-la, colocamos $p = 70$ em qualquer uma das duas funções. Vou fazer nas duas, porque assim a gente já confere:
+
+$$O = -4 + 0{,}2 \cdot 70 = -4 + 14 = 10$$
+
+$$D = 27{,}5 - 0{,}25 \cdot 70 = 27{,}5 - 17{,}5 = 10$$
+
+Deu 10 nas duas, como tinha que dar. A **quantidade de equilíbrio** é de **10 unidades** por dia.
+
+::: {.callout-tip}
+## Resposta do item c
+O ponto de equilíbrio do mercado é **preço de R\$ 70,00** e **quantidade de 10 unidades** por dia. Nesse preço, quem quer comprar e quem quer vender estão pedindo a mesma quantidade.
+:::
+
+---
+
+## Vendo no gráfico
+
+No vídeo eu deixei o gráfico para outra aula, mas aqui no texto dá para colocar. Cada função do primeiro grau é uma **reta**. O ponto de equilíbrio é justamente onde as duas retas se cruzam:
+
+![](imagens/oferta_demanda_grafico.png){fig-align="center" width="100%"}
+
+Repare que o gráfico mostra tudo o que a gente calculou:
+
+- no preço 10, a reta da demanda está na altura 25 (item a);
+- as retas se encontram no preço 70, na altura 10 (item c).
+
+E dá para ver mais uma coisa. **À esquerda** do equilíbrio, com o preço baixo, a reta da demanda fica **acima** da oferta: as pessoas querem comprar mais do que os vendedores querem vender. **À direita**, com o preço alto, acontece o contrário. O equilíbrio é o único preço em que as duas vontades se encontram.
+
+::: {.callout-note}
+## Curiosidade: onde as funções fazem sentido
+Quantidade negativa não existe na vida real, então cada função só vale num pedaço:
+
+- a oferta $O = -4 + 0{,}2p$ só fica positiva a partir de $p = 20$ (porque $-4 + 0{,}2 \cdot 20 = 0$);
+- a demanda $D = 27{,}5 - 0{,}25p$ chega a zero em $p = 110$ (porque $27{,}5 - 0{,}25 \cdot 110 = 0$).
+
+Por isso, no gráfico, cada reta começa ou termina no eixo. E olha que interessante: no item b, com o preço de R\$ 270,00, a demanda daria $27{,}5 - 0{,}25 \cdot 270 = -40$. Nesse preço os vendedores querem vender 50 unidades, mas ninguém mais quer comprar! O item b olha só para o lado de quem vende.
+:::
+
+---
+
+## Dá para ter uma fórmula?
+
+Dá sim. Se a oferta for $O = a + bp$ e a demanda for $D = c - dp$, igualamos as duas:
+
+$$a + bp = c - dp$$
+
+Somando $dp$ dos dois lados e subtraindo $a$ dos dois lados:
+
+$$bp + dp = c - a$$
+
+$$(b + d)\,p = c - a$$
+
+E dividindo os dois lados por $(b + d)$:
+
+$$p = \frac{c - a}{b + d}$$
+
+No nosso exercício, $a = -4$, $b = 0{,}2$, $c = 27{,}5$ e $d = 0{,}25$:
+
+$$p = \frac{27{,}5 - (-4)}{0{,}2 + 0{,}25} = \frac{31{,}5}{0{,}45} = 70$$
+
+Mesma conta que fizemos no item c, só que escrita de uma vez. Mas cuidado: fórmula decorada a gente esquece. O caminho de igualar as funções e isolar o $p$ funciona sempre, então treine ele primeiro.
+
+::: {.callout-tip}
+## 💻 Quer conferir no computador?
+Com poucas linhas de Python você confere os três itens:
+
+```python
+def oferta(p):
+    return -4 + 0.2 * p
+
+def demanda(p):
+    return 27.5 - 0.25 * p
+
+# item a: demanda quando p = 10
+print("a)", demanda(10))              # 25.0
+
+# item b: preço para a oferta ser 50  ->  -4 + 0,2p = 50
+print("b)", (50 + 4) / 0.2)           # 270.0
+
+# item c: equilíbrio  ->  p = (c - a) / (b + d)
+p_eq = (27.5 - (-4)) / (0.2 + 0.25)
+print("c)", p_eq, oferta(p_eq), demanda(p_eq))   # 70.0 10.0 10.0
+```
+:::
+
+---
+
+## Agora é com você: exercícios
+
+**1. Usando as mesmas funções do exemplo ($O = -4 + 0{,}2p$ e $D = 27{,}5 - 0{,}25p$), determine:**
+
+a) a quantidade demandada quando o preço é R\$ 30,00;
+
+b) a quantidade ofertada quando o preço é R\$ 50,00;
+
+c) o preço para que a quantidade demandada seja 15;
+
+d) no preço de R\$ 50,00, as pessoas querem comprar mais ou menos do que os vendedores querem vender?
+
+**2. Em outro mercado, as funções diárias são $O = -10 + 0{,}5p$ e $D = 50 - p$. Encontre o ponto de equilíbrio.**
+
+::: {.callout-note collapse="true"}
+## Gabarito (clique para abrir)
+
+**1.**
+a) $D = 27{,}5 - 0{,}25 \cdot 30 = 27{,}5 - 7{,}5 = 20$ unidades.
+b) $O = -4 + 0{,}2 \cdot 50 = -4 + 10 = 6$ unidades.
+c) $15 = 27{,}5 - 0{,}25p$. Somando $0{,}25p$ dos dois lados e subtraindo 15 dos dois lados: $0{,}25p = 12{,}5$. Dividindo os dois lados por $0{,}25$: $p = \frac{12{,}5}{0{,}25} = \frac{1250}{25} = 50$. O preço é R\$ 50,00.
+d) Querem comprar mais: no preço 50 a demanda é 15 e a oferta é 6. O preço está abaixo do equilíbrio (70), então falta produto.
+
+**2.** $-10 + 0{,}5p = 50 - p$. Somando $p$ dos dois lados e somando 10 dos dois lados: $1{,}5p = 60$. Dividindo os dois lados por $1{,}5$: $p = \frac{60}{1{,}5} = \frac{600}{15} = 40$.
+Quantidade: $O = -10 + 0{,}5 \cdot 40 = 10$ e $D = 50 - 40 = 10$.
+Ponto de equilíbrio: preço R\$ 40,00 e quantidade 10 unidades.
+:::
+
+---
+
+## A aula em vídeo
+
+Esse exercício está resolvido no quadro, passo a passo, numa das aulas mais procuradas do meu canal. Se preferir ver a explicação em vídeo, está aqui:
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/YMH6cdNKADE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+---
+
+## Para fechar
+
+Recapitulando o que a gente fez:
+
+1. **Item a:** o enunciado deu o preço, então trocamos o $p$ na função e respeitamos a ordem das operações: $D = 25$.
+2. **Item b:** o enunciado deu a quantidade, então montamos a equação e isolamos o $p$: $p = 270$.
+3. **Item c:** igualamos oferta e demanda, achamos o preço de equilíbrio ($p = 70$) e voltamos numa das funções para achar a quantidade ($10$ unidades).
+
+Com esses três movimentos você resolve a grande maioria dos exercícios de oferta e demanda linear. Faça os exercícios aí em cima, que você vai pegando o jeito. E se ficar alguma dúvida, deixe nos comentários do vídeo ou [me mande uma mensagem](../contato.html). Vamos conversando!
+
+Valeu, abraço e até a próxima!

@@ -1,0 +1,6 @@
+/* Estilo do site Prof. Davi Rocha (o mesmo arquivo pode ir para o site profissional) */
+.card { border-radius: 12px; }
+.card-body h4 { margin-top: .2rem; }
+.hero-ensino { padding: 1.2rem 0 .4rem; }
+.hero-ensino .lead { font-size: 1.15rem; }
+.page-footer a { text-decoration: underline; }

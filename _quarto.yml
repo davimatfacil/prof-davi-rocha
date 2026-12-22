@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: docs
+
+execute:
+  freeze: auto   # cada página roda o código uma vez; só roda de novo se o .qmd mudar
+
+website:
+  title: "Prof. Davi Rocha"
+  description: "Matemática Fácil, Fé e Ciência e jogos educativos gratuitos com o Prof. Davi Rocha."
+  site-url: "https://davimatfacil.github.io/prof-davi-rocha"
+  open-graph: true
+  twitter-card: true
+  image: "img/og-davi.png"
+  google-analytics: "G-C3WERYEY0W"
+
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Início
+      - href: fe-e-ciencia/index.qmd
+        text: Fé e Ciência
+      - href: matematica/index.qmd
+        text: Matemática Fácil
+      - href: jogos/index.qmd
+        text: Jogos
+      - href: videos.qmd
+        text: Vídeos
+      - href: aulas.qmd
+        text: Aulas
+    right:
+      - icon: youtube
+        href: https://www.youtube.com/@DaviRocha_ML
+      - icon: github
+        href: https://github.com/davimatfacil
+      - icon: envelope
+        href: contato.qmd
+
+  page-footer:
+    left: "© 2026 Prof. Davi Rocha"
+    right: "Também faço consultoria em estatística e machine learning: [conheça o site profissional](https://davimatfacil.github.io/meu-site/)"
+
+format:
+  html:
+    theme: cosmo
+    css: css/styles.css
+    toc: true
+    code-copy: true
+    lang: pt-BR

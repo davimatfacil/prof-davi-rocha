@@ -1,0 +1,225 @@
+---
+title: "O Problema do Aniversário"
+author: "prof. Davi Rocha"
+date: "2026-10-15"
+lang: pt-BR
+---
+
+## Uma aposta que parece fácil de ganhar
+
+Imagine uma sala com **50 pessoas**. Pode ser uma turma de faculdade, uma reunião de condomínio, uma festa de família. Eu chego e faço uma aposta com você:
+
+> *"Aposto que aqui dentro existem pelo menos duas pessoas que fazem aniversário no mesmo dia."*
+
+Você pensa: o ano tem 365 dias e a sala tem só 50 pessoas. Sobram dias demais! A chance de eu ganhar deve ser pequena, talvez uns 15%, não é verdade?
+
+Pois bem... a chance de eu ganhar essa aposta é de **97%**. E com apenas **23 pessoas** ela já passa de **50%**.
+
+Esse é o famoso **Problema do Aniversário**, um dentre muitos resultados surpreendentes da probabilidade. E o melhor: dá para fazer a conta na mão, passo a passo. Vamos fazer juntos!
+
+---
+
+## Antes da conta: as regras do jogo
+
+Toda conta de probabilidade começa com algumas **hipóteses simplificadoras**. Aqui vamos usar três:
+
+- O ano tem **365 dias**. Deixamos o 29 de fevereiro de fora.
+- Todos os dias são **igualmente prováveis** para um nascimento.
+- Os aniversários das pessoas são **independentes**: não há gêmeos na sala.
+
+Na vida real os nascimentos não são perfeitamente iguais ao longo do ano (há meses com mais nascimentos que outros). Curiosamente, isso só **aumenta** a chance de coincidência. Ou seja, as nossas contas estão até sendo "generosas" com quem aposta contra.
+
+---
+
+## O truque: calcular o contrário
+
+Calcular diretamente "a chance de existir pelo menos um par" é trabalhoso: pode ser um par, dois pares, três pessoas no mesmo dia... São muitos casos.
+
+O caminho mais esperto é calcular o **contrário**: a chance de **ninguém** coincidir. Depois é só subtrair de 1.
+
+$$P(\text{pelo menos um par}) = 1 - P(\text{ninguém coincide})$$
+
+E a chance de ninguém coincidir é fácil de montar, pessoa por pessoa. Vamos imaginar as pessoas entrando na sala uma de cada vez.
+
+---
+
+## Fazendo na mão: 2, 3 e 4 pessoas
+
+**Com 2 pessoas.** A primeira pessoa pode ter nascido em qualquer dia: são 365 dias livres em 365, ou seja, $\frac{365}{365} = 1$. A segunda precisa nascer num dia **diferente** do da primeira: sobram 364 dias livres.
+
+$$P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} = 0{,}99726$$
+
+$$P(\text{par}) = 1 - 0{,}99726 = 0{,}00274 \approx 0{,}27\%$$
+
+Bem pequena, como a intuição esperava.
+
+**Com 3 pessoas.** A terceira precisa fugir dos dois dias já ocupados: sobram 363.
+
+$$P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} \times \frac{363}{365} = 0{,}99726 \times 0{,}99452 = 0{,}99180$$
+
+$$P(\text{par}) = 1 - 0{,}99180 \approx 0{,}82\%$$
+
+**Com 4 pessoas.** A quarta tem 362 dias livres.
+
+$$P(\text{ninguém coincide}) = 0{,}99180 \times \frac{362}{365} = 0{,}99180 \times 0{,}99178 = 0{,}98364$$
+
+$$P(\text{par}) = 1 - 0{,}98364 \approx 1{,}64\%$$
+
+Percebeu o padrão? Cada pessoa nova **multiplica** a chance de ninguém coincidir por um número um pouquinho menor que 1. Um pouquinho de cada vez... mas são muitas multiplicações.
+
+---
+
+## A fórmula geral
+
+Vamos olhar com calma para o padrão das contas acima. Cada pessoa que entra na sala encontra alguns dias já "ocupados" pelas pessoas que entraram antes dela:
+
+| Quem entra | Quantas pessoas já estão na sala | Dias livres | Fator da conta |
+|:---:|:---:|:---:|:---:|
+| 1ª pessoa | 0 | $365 - 0 = 365$ | $\frac{365}{365}$ |
+| 2ª pessoa | 1 | $365 - 1 = 364$ | $\frac{364}{365}$ |
+| 3ª pessoa | 2 | $365 - 2 = 363$ | $\frac{363}{365}$ |
+| 4ª pessoa | 3 | $365 - 3 = 362$ | $\frac{362}{365}$ |
+
+Repare na coluna do meio: quando a **4ª** pessoa entra, **3** já estão lá dentro. Quando a **10ª** entra, **9** já estão lá. Sempre uma a menos que a posição de quem está entrando.
+
+Então, quando a pessoa de número $k$ entra, já há $k - 1$ pessoas na sala. Como estamos calculando o caso em que ninguém coincide, cada uma delas ocupa um dia diferente: são $k - 1$ dias ocupados. Sobram:
+
+$$\text{dias livres para a } k\text{-ésima pessoa} = 365 - (k - 1)$$
+
+A última pessoa de um grupo de $n$ pessoas é a de número $k = n$. Ela encontra $n - 1$ pessoas na sala e, portanto, $365 - (n - 1)$ dias livres. Por exemplo, num grupo de 23 pessoas, a 23ª encontra 22 dias ocupados e $365 - 22 = 343$ dias livres.
+
+Juntando tudo, multiplicamos um fator para cada pessoa, da 1ª até a $n$-ésima:
+
+$$P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} \times \frac{363}{365} \times \cdots \times \frac{365 - (n-1)}{365}$$
+
+Para 23 pessoas, isso é:
+
+$$P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} \times \cdots \times \frac{343}{365} = 0{,}4927$$
+
+E, como antes:
+
+$$P(\text{pelo menos um par}) = 1 - P(\text{ninguém coincide})$$
+
+Fazendo essa conta para alguns tamanhos de grupo:
+
+| Pessoas na sala | Chance de pelo menos um par | Número de pares possíveis |
+|:---:|:---:|:---:|
+| 5 | 2,7% | 10 |
+| 10 | 11,7% | 45 |
+| 20 | 41,1% | 190 |
+| **23** | **50,7%** | **253** |
+| 30 | 70,6% | 435 |
+| 40 | 89,1% | 780 |
+| **50** | **97,0%** | **1.225** |
+| 60 | 99,4% | 1.770 |
+
+Com 23 pessoas, ganhar a aposta é como tirar cara ou coroa. Com 50, é quase certeza.
+
+![](imagens/aniversario_grafico.png){fig-align="center" width="100%"}
+
+---
+
+## Por que a nossa intuição erra tanto?
+
+Porque, quando ouvimos a pergunta, pensamos automaticamente em **nós mesmos**: *"Qual a chance de alguém aqui fazer aniversário no **meu** dia?"*
+
+Aqui a conta muda. Numa sala de 50 pessoas, você compara o seu aniversário com as outras 49. Cada uma tem $\frac{364}{365}$ de chance de **não** cair no seu dia:
+
+$$P(\text{alguém no meu dia}) = 1 - \left(\frac{364}{365}\right)^{49} = 1 - 0{,}874 \approx 12{,}6\%$$
+
+Ou seja: **12,6%** para "alguém no meu dia" contra **97%** para "quaisquer duas pessoas". É exatamente essa diferença que a linha tracejada do gráfico mostra.
+
+A pergunta do aniversário envolve **todas as relações** da sala. A Ana pode coincidir com o Caio, o Caio com a Eva, a Bia com o Davi... Cada par de pessoas é uma nova chance de coincidência.
+
+E quantos pares existem? Cada pessoa pode formar par com as outras $n-1$, mas assim cada par é contado duas vezes (Ana–Caio é o mesmo par que Caio–Ana). Por isso dividimos por 2:
+
+$$\text{número de pares} = \frac{n \times (n-1)}{2}$$
+
+![](imagens/aniversario_pares.png){fig-align="center" width="100%"}
+
+- Com 5 pessoas: $\frac{5 \times 4}{2} = 10$ pares.
+- Com 23 pessoas: $\frac{23 \times 22}{2} = 253$ pares.
+- Com 50 pessoas: $\frac{50 \times 49}{2} = 1.225$ pares!
+
+Agora uma curiosidade bonita. Para ter 50% de chance de alguém fazer aniversário **no seu dia**, você precisaria de cerca de **253 outras pessoas**. Esse número já apareceu ali em cima: é a quantidade de pares que se forma com as **23 pessoas** da aposta. A intuição conta as pessoas; a matemática conta as relações entre elas.
+
+---
+
+## Ensina-nos a contar os nossos dias
+
+No Salmo 90, o único salmo atribuído a Moisés, há um pedido que sempre me chamou atenção:
+
+> *"Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sábios."*
+> — Salmo 90:12
+
+Moisés pede para aprender a **contar os dias**. E repare: ele **pede para ser ensinado**, como quem reconhece que, sozinhos, contamos mal.
+
+O problema do aniversário mostra isso de um jeito muito concreto. Diante de 365 dias e 50 pessoas, quase todo mundo erra a conta, e erra feio: chuta 15% quando a resposta é 97%. Precisamos de um método, de humildade para fazer a conta com cuidado e de disposição para aceitar quando o resultado contraria o que achávamos.
+
+O mesmo salmo lembra que a nossa vida dura **setenta, oitenta anos** (v. 10). Setenta anos são $70 \times 365 = 25.550$ dias. Parece muito, mas é um número que cabe numa calculadora. Contar os dias, no sentido do Salmo, é perceber que eles são **finitos**, que cada um importa e que viver com sabedoria começa por enxergar a realidade como ela é.
+
+---
+
+## A conta que olha para o outro
+
+O erro da intuição tem uma lição a mais. Ela erra porque olha para **"o meu dia"**. A conta certa olha para **todas as relações** da sala.
+
+Paulo, ao descrever a igreja como um corpo, mostra como os membros estão ligados uns aos outros:
+
+> *"De maneira que, se um membro padece, todos os membros padecem com ele; e, se um membro é honrado, todos os membros se regozijam com ele."*
+> — 1 Coríntios 12:26
+
+Numa comunidade de 50 pessoas, existem 50 vidas e **1.225 relações** entre elas. Talvez seja por isso que a vida em comunidade surpreende tanto, para o bem e para o mal. A riqueza (e a complexidade) de um grupo cresce no ritmo dos **pares**, bem mais rápido que o número de pessoas.
+
+---
+
+## Coincidência ou providência?
+
+Quantas vezes já ouvimos: *"Não acredito, você faz aniversário no mesmo dia que eu! Isso é um sinal!"*
+
+A matemática nos ajuda a ter **discernimento** aqui. Numa sala de 50 pessoas, encontrar dois aniversários iguais é o esperado. Chamar isso de milagre seria contar mal os dias.
+
+E isso combina com a fé. A Bíblia sempre colocou o "acaso" debaixo do governo de Deus:
+
+> *"A sorte se lança no regaço, mas do SENHOR procede toda a sua disposição."*
+> — Provérbios 16:33
+
+As leis da probabilidade, que fazem o 97% aparecer em qualquer sala do mundo, também são parte da ordem que o Criador colocou na criação. O que para nós parece aleatório, para Ele é conhecido em detalhes:
+
+> *"E até mesmo os cabelos da vossa cabeça estão todos contados."*
+> — Mateus 10:30
+
+Nós precisamos de fórmulas, tabelas e gráficos para contar os dias. Deus conta até os cabelos.
+
+---
+
+::: {.callout-tip}
+## 💻 Quer conferir no computador?
+Com poucas linhas de Python você reproduz a tabela inteira:
+
+```python
+def chance_de_par(n):
+    ninguem = 1.0
+    for k in range(1, n + 1):              # pessoa 1, 2, ..., n
+        ninguem *= (365 - (k - 1)) / 365   # a k-ésima pessoa tem 365 - (k - 1) dias livres
+    return 1 - ninguem
+
+for n in [5, 10, 20, 23, 30, 40, 50, 60]:
+    print(n, "pessoas:", round(100 * chance_de_par(n), 1), "%")
+```
+:::
+
+::: {.callout-note}
+## 🎥 Assista à aula
+Anos atrás gravei uma aula sobre o Problema do Aniversário para o meu canal. Naquela época os vídeos eram dedicados só ao ensino da matemática, então a aula traz as contas e o raciocínio do problema, sem a reflexão de fé deste artigo. Os dois se completam: o vídeo ensina a matemática, e este texto acrescenta a reflexão.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/SuMGlnyQpeQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+:::
+
+**Então, quanto vale a sua intuição?**
+
+Ela é um bom ponto de partida, e a conta feita com cuidado confirma ou corrige o que ela diz. O problema do aniversário nos ensina a desconfiar do primeiro chute, a fazer a conta com cuidado e a olhar para as relações entre todos. E nos lembra do pedido de Moisés: que Deus nos ensine a contar os nossos dias, para que alcancemos corações sábios.
+
+*Citações bíblicas: Almeida Revista e Corrigida (ARC).*
+
+------------------------------------------------------------------------

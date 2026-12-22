@@ -1,0 +1,45 @@
+---
+title: "Fé e Ciência"
+subtitle: "Matemática para pensar sobre a criação, o acaso e a providência"
+toc: false
+---
+
+Textos em tom de conversa, com conta feita passo a passo e um versículo para pensar junto. Do mais novo para o mais antigo.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+#### [O Problema do Aniversário](problema-do-aniversario.html)
+[📅 out/2026]{.text-muted .small}
+
+*Probabilidade | Contagem | Reflexão*
+
+Por que 23 pessoas já bastam para 50% de chance de aniversários iguais, e o que o Salmo 90:12 nos ensina sobre contar os dias.
+
+[Ler artigo →](problema-do-aniversario.html){.btn .btn-outline-primary}
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Números Primos, Átomos e Criação](numeros-primos-atomos-e-criacao.html)
+[📅 jun/2026]{.text-muted .small}
+
+*Teoria dos Números | Criptografia | Reflexão*
+
+Os números que não se misturam com ninguém — e o que o Teorema Fundamental da Aritmética revela sobre o Criador.
+
+[Ler artigo →](numeros-primos-atomos-e-criacao.html){.btn .btn-outline-primary}
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [O Galinheiro de Descartes](galinheiro-de-descartes.html)
+[📅 fev/2026]{.text-muted .small}
+
+*Otimização | Cálculo Diferencial*
+
+Como um problema simples de galinheiro revela o poder da derivada — e por que o homem de exatas é um Imitador do Criador.
+
+[Ler artigo →](galinheiro-de-descartes.html){.btn .btn-outline-primary}
+:::
+
+:::
+

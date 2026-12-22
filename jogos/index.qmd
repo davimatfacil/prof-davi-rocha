@@ -1,0 +1,168 @@
+---
+title: "Jogos"
+subtitle: "Jogos educativos gratuitos, criados para aprender brincando"
+description: "Jogos educativos gratuitos de Davi Rocha: Trilha de Abraão, Arca da Tabuada, Conquista da Grade, A Arca de Noé, Davi e Golias, Juízes, Labirinto do Êxodo, Divisão, Balança do Peso Justo e Batalha de Funções. Abrem direto no navegador."
+image: img/trilha-de-abraao.png
+toc: false
+---
+
+Gosto de ensinar e de programar, e os jogos são onde as duas coisas se encontram. Cada um é feito para ser **simples de abrir** (basta um link, sem instalar nada), **gratuito** e **bom para jogar em grupo**: em casa, na igreja ou na sala de aula. Funcionam no computador e no celular.
+
+## ✝️ Jogos bíblicos
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🧭 Trilha de Abraão
+
+[Bíblia]{.badge .text-bg-primary} [1 a 4 jogadores]{.badge .text-bg-secondary}
+
+Jogo de trilha sobre **Gênesis 12–50**. Os jogadores partem de Ur dos Caldeus e caminham 40 casas até Gósen, passando pelas histórias de Abraão, Isaque, Jacó e José. Há perguntas de múltipla escolha com a referência bíblica para leitura, e episódios que fazem avançar, voltar, perder a vez ou ganhar estrelas. Vence quem juntar mais estrelas.
+
+[▶ Jogar](https://davimatfacil.github.io/trilha-de-abraao/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### ⛵ A Arca de Noé: Jogo da Memória
+
+[Bíblia]{.badge .text-bg-primary} [Crianças]{.badge .text-bg-secondary}
+
+Jogo da memória pensado para crianças de cerca de 7 anos. Em 3 fases (4, 6 e 8 pares), a criança encontra os pares de animais e eles entram na arca. Quanto menos jogadas, mais estrelas, e ao fim de cada fase há uma curiosidade de Gênesis com uma pergunta bônus. Conforme os animais são salvos, a chuva diminui e aparece o arco-íris.
+
+[▶ Jogar](https://davimatfacil.github.io/memoria-arca/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🐑 Davi e Golias
+
+[Bíblia]{.badge .text-bg-primary} [Crianças]{.badge .text-bg-secondary} [Plataforma]{.badge .text-bg-secondary}
+
+Jogo de plataforma sobre **1 Samuel 17**, em três fases curtas. No campo, a criança junta as ovelhas e espanta o leão e o urso para livrar os cordeiros. No ribeiro, pula de pedra em pedra e escolhe 5 pedras lisas. No vale de Elá, tira a armadura de Saul, desvia das afrontas do gigante e lança a pedra com a funda na hora certa. Cada fase mostra o versículo daquela parte da história.
+
+[▶ Jogar](https://davimatfacil.github.io/davi-golias/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🃏 Juízes: Jogo da Memória
+
+[Bíblia]{.badge .text-bg-primary} [Crianças]{.badge .text-bg-secondary}
+
+Jogo da memória sobre o livro de **Juízes**: a criança junta cada juiz com o que ele fez, como Gideão com os 300 homens e as tochas, ou Débora julgando debaixo da palmeira. São 8 juízes, de Otniel a Sansão, cada um com a referência para ler. No modo fácil são 4 pares e a carta do juiz traz um desenho de dica; no normal são os 8 pares, e a criança precisa lembrar da história.
+
+[▶ Jogar](https://davimatfacil.github.io/memoria-juizes/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### ☁️ Labirinto do Êxodo
+
+[Bíblia]{.badge .text-bg-primary} [Crianças]{.badge .text-bg-secondary} [Labirinto]{.badge .text-bg-secondary}
+
+Jogo de labirinto sobre **Êxodo 13–17**. A criança guia o povo de Israel pelo deserto, numa grade vista de cima, e passa por quatro paradas: segue a coluna de nuvem e de fogo, leva a madeira às águas amargas de Mara, recolhe o maná um dia de cada vez e leva Moisés até a rocha que dá água. Há uma aba para os pequenos e outra para 8 a 12 anos, e o labirinto muda a cada partida. A lição que amarra tudo: Deus cuida de nós um dia de cada vez.
+
+[▶ Jogar](https://davimatfacil.github.io/labirinto-exodo/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+:::
+
+## 🧮 Jogos de matemática
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🚢 Arca da Tabuada
+
+[Matemática]{.badge .text-bg-success} [Bíblia]{.badge .text-bg-primary} [Em família]{.badge .text-bg-secondary}
+
+Para o adulto e a criança jogarem juntos. A criança resolve problemas da **tabuada do 2 ao 10** em histórias sobre Noé, e o adulto lê a cena e faz perguntas de conversa. A cada acerto, um animal entra na arca. No final, a família pega a Bíblia para encontrar um versículo.
+
+[▶ Jogar](https://davimatfacil.github.io/arca-da-tabuada/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🏁 Conquista da Grade
+
+[Matemática]{.badge .text-bg-success} [Porcentagem]{.badge .text-bg-secondary} [Com um adulto]{.badge .text-bg-secondary}
+
+Para a criança entender que **porcentagem é uma parte de 100**: numa grade 10×10, 1 quadradinho vale 1%. Ela pinta e confere os palpites nas *Missões* (50%, 25%, 10% e outros valores), joga cartas para completar exatamente 100% e responder "quanto falta?" na *Conquista*, e no *Mercadinho* usa a porcentagem como desconto em reais. O jogo traz um guia para o adulto conduzir a conversa, e dá para personalizar os nomes pelo link.
+
+[▶ Jogar](https://davimatfacil.github.io/conquista-da-grade/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🍞 Divisão: Pães e Cestos
+
+[Matemática]{.badge .text-bg-success} [6º ano]{.badge .text-bg-secondary}
+
+Para aprender (ou reforçar) a **divisão**, com um tema bíblico discreto. No nível 1, o aluno reparte pães em cestos e vê a divisão e o resto acontecerem. Nos níveis 2 e 3, o jogo guia a conta passo a passo, com divisor de 1 e de 2 algarismos, e mostra o feedback no ponto exato do erro.
+
+[▶ Jogar](https://davimatfacil.github.io/divisao-biblia/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### ⚖️ Balança do Peso Justo e Mercador Honesto
+
+[Matemática]{.badge .text-bg-success} [Bíblia]{.badge .text-bg-primary} [Equações]{.badge .text-bg-secondary}
+
+Dois jogos sobre **equações do 1º grau** com uma balança de pratos. Na *Balança do Peso Justo*, o desafio é descobrir quanto pesa o saco misterioso x mantendo a balança justa: o que sai de um prato sai do outro. No *Mercador Honesto*, é preciso conferir se o mercador falou a verdade. Os dois trazem referências de Provérbios sobre balanças justas.
+
+[▶ Balança do Peso Justo](https://davimatfacil.github.io/balanca-biblia/){.btn .btn-success target="_blank"}
+[▶ Mercador Honesto](https://davimatfacil.github.io/balanca-biblia/mercador-honesto.html){.btn .btn-outline-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### ⚔️ Batalha de Funções
+
+[Matemática]{.badge .text-bg-success} [Cálculo]{.badge .text-bg-secondary}
+
+Funções matemáticas batalham na tela. Quando uma função encontra um operador (derivada ou integral), a matemática acontece à vista: x³ vira 3x², depois 6x, depois 6, e por fim a função some. Cada operador tem cargas limitadas e algumas funções têm curiosidades, como eˣ, que não muda ao ser derivada, e sen e cos, que giram em ciclo.
+
+[▶ Jogar](https://davimatfacil.github.io/batalha-de-funcoes/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+:::
+
+## 💬 Sugestões e uso em sala
+
+Tem uma **ideia de jogo ou de pergunta**, quer usar algum deles com a sua turma ou grupo, ou é professor ou desenvolvedor e quer replicar um dos jogos? Escreva para mim.
+
+[Enviar mensagem](../contato.html){.btn .btn-primary}

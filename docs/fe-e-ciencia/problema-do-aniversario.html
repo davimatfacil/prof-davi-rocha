@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="prof. Davi Rocha">
+
+<title>O Problema do Aniversário – Prof.&nbsp;Davi Rocha</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5f41be93545d124fc90ff267e04a418c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-C3WERYEY0W"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-C3WERYEY0W', { 'anonymize_ip': true});
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../css/styles.css">
+<meta property="og:title" content="O Problema do Aniversário – Prof.&nbsp;Davi Rocha">
+<meta property="og:description" content="Matemática Fácil, Fé e Ciência e jogos educativos gratuitos com o Prof.&nbsp;Davi Rocha.">
+<meta property="og:image" content="https://davimatfacil.github.io/prof-davi-rocha/fe-e-ciencia/imagens/aniversario_grafico.png">
+<meta property="og:site_name" content="Prof. Davi Rocha">
+<meta property="og:image:height" content="560">
+<meta property="og:image:width" content="1024">
+<meta name="twitter:title" content="O Problema do Aniversário – Prof.&nbsp;Davi Rocha">
+<meta name="twitter:description" content="Matemática Fácil, Fé e Ciência e jogos educativos gratuitos com o Prof.&nbsp;Davi Rocha.">
+<meta name="twitter:image" content="https://davimatfacil.github.io/prof-davi-rocha/fe-e-ciencia/imagens/aniversario_grafico.png">
+<meta name="twitter:image-height" content="560">
+<meta name="twitter:image-width" content="1024">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Prof.&nbsp;Davi Rocha</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../fe-e-ciencia/index.html"> 
+<span class="menu-text">Fé e Ciência</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../matematica/index.html"> 
+<span class="menu-text">Matemática Fácil</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../jogos/index.html"> 
+<span class="menu-text">Jogos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../videos.html"> 
+<span class="menu-text">Vídeos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../aulas.html"> 
+<span class="menu-text">Aulas</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@DaviRocha_ML"> <i class="bi bi-youtube" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/davimatfacil"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../contato.html"> <i class="bi bi-envelope" role="img">
+</i> 
+<span class="menu-text">Fale comigo</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Nesta página</h2>
+   
+  <ul>
+  <li><a href="#uma-aposta-que-parece-fácil-de-ganhar" id="toc-uma-aposta-que-parece-fácil-de-ganhar" class="nav-link active" data-scroll-target="#uma-aposta-que-parece-fácil-de-ganhar">Uma aposta que parece fácil de ganhar</a></li>
+  <li><a href="#antes-da-conta-as-regras-do-jogo" id="toc-antes-da-conta-as-regras-do-jogo" class="nav-link" data-scroll-target="#antes-da-conta-as-regras-do-jogo">Antes da conta: as regras do jogo</a></li>
+  <li><a href="#o-truque-calcular-o-contrário" id="toc-o-truque-calcular-o-contrário" class="nav-link" data-scroll-target="#o-truque-calcular-o-contrário">O truque: calcular o contrário</a></li>
+  <li><a href="#fazendo-na-mão-2-3-e-4-pessoas" id="toc-fazendo-na-mão-2-3-e-4-pessoas" class="nav-link" data-scroll-target="#fazendo-na-mão-2-3-e-4-pessoas">Fazendo na mão: 2, 3 e 4 pessoas</a></li>
+  <li><a href="#a-fórmula-geral" id="toc-a-fórmula-geral" class="nav-link" data-scroll-target="#a-fórmula-geral">A fórmula geral</a></li>
+  <li><a href="#por-que-a-nossa-intuição-erra-tanto" id="toc-por-que-a-nossa-intuição-erra-tanto" class="nav-link" data-scroll-target="#por-que-a-nossa-intuição-erra-tanto">Por que a nossa intuição erra tanto?</a></li>
+  <li><a href="#ensina-nos-a-contar-os-nossos-dias" id="toc-ensina-nos-a-contar-os-nossos-dias" class="nav-link" data-scroll-target="#ensina-nos-a-contar-os-nossos-dias">Ensina-nos a contar os nossos dias</a></li>
+  <li><a href="#a-conta-que-olha-para-o-outro" id="toc-a-conta-que-olha-para-o-outro" class="nav-link" data-scroll-target="#a-conta-que-olha-para-o-outro">A conta que olha para o outro</a></li>
+  <li><a href="#coincidência-ou-providência" id="toc-coincidência-ou-providência" class="nav-link" data-scroll-target="#coincidência-ou-providência">Coincidência ou providência?</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">O Problema do Aniversário</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autor</div>
+    <div class="quarto-title-meta-contents">
+             <p>prof. Davi Rocha </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Data de Publicação</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">15 de outubro de 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="uma-aposta-que-parece-fácil-de-ganhar" class="level2">
+<h2 class="anchored" data-anchor-id="uma-aposta-que-parece-fácil-de-ganhar">Uma aposta que parece fácil de ganhar</h2>
+<p>Imagine uma sala com <strong>50 pessoas</strong>. Pode ser uma turma de faculdade, uma reunião de condomínio, uma festa de família. Eu chego e faço uma aposta com você:</p>
+<blockquote class="blockquote">
+<p><em>“Aposto que aqui dentro existem pelo menos duas pessoas que fazem aniversário no mesmo dia.”</em></p>
+</blockquote>
+<p>Você pensa: o ano tem 365 dias e a sala tem só 50 pessoas. Sobram dias demais! A chance de eu ganhar deve ser pequena, talvez uns 15%, não é verdade?</p>
+<p>Pois bem… a chance de eu ganhar essa aposta é de <strong>97%</strong>. E com apenas <strong>23 pessoas</strong> ela já passa de <strong>50%</strong>.</p>
+<p>Esse é o famoso <strong>Problema do Aniversário</strong>, um dentre muitos resultados surpreendentes da probabilidade. E o melhor: dá para fazer a conta na mão, passo a passo. Vamos fazer juntos!</p>
+<hr>
+</section>
+<section id="antes-da-conta-as-regras-do-jogo" class="level2">
+<h2 class="anchored" data-anchor-id="antes-da-conta-as-regras-do-jogo">Antes da conta: as regras do jogo</h2>
+<p>Toda conta de probabilidade começa com algumas <strong>hipóteses simplificadoras</strong>. Aqui vamos usar três:</p>
+<ul>
+<li>O ano tem <strong>365 dias</strong>. Deixamos o 29 de fevereiro de fora.</li>
+<li>Todos os dias são <strong>igualmente prováveis</strong> para um nascimento.</li>
+<li>Os aniversários das pessoas são <strong>independentes</strong>: não há gêmeos na sala.</li>
+</ul>
+<p>Na vida real os nascimentos não são perfeitamente iguais ao longo do ano (há meses com mais nascimentos que outros). Curiosamente, isso só <strong>aumenta</strong> a chance de coincidência. Ou seja, as nossas contas estão até sendo “generosas” com quem aposta contra.</p>
+<hr>
+</section>
+<section id="o-truque-calcular-o-contrário" class="level2">
+<h2 class="anchored" data-anchor-id="o-truque-calcular-o-contrário">O truque: calcular o contrário</h2>
+<p>Calcular diretamente “a chance de existir pelo menos um par” é trabalhoso: pode ser um par, dois pares, três pessoas no mesmo dia… São muitos casos.</p>
+<p>O caminho mais esperto é calcular o <strong>contrário</strong>: a chance de <strong>ninguém</strong> coincidir. Depois é só subtrair de 1.</p>
+<p><span class="math display">\[P(\text{pelo menos um par}) = 1 - P(\text{ninguém coincide})\]</span></p>
+<p>E a chance de ninguém coincidir é fácil de montar, pessoa por pessoa. Vamos imaginar as pessoas entrando na sala uma de cada vez.</p>
+<hr>
+</section>
+<section id="fazendo-na-mão-2-3-e-4-pessoas" class="level2">
+<h2 class="anchored" data-anchor-id="fazendo-na-mão-2-3-e-4-pessoas">Fazendo na mão: 2, 3 e 4 pessoas</h2>
+<p><strong>Com 2 pessoas.</strong> A primeira pessoa pode ter nascido em qualquer dia: são 365 dias livres em 365, ou seja, <span class="math inline">\(\frac{365}{365} = 1\)</span>. A segunda precisa nascer num dia <strong>diferente</strong> do da primeira: sobram 364 dias livres.</p>
+<p><span class="math display">\[P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} = 0{,}99726\]</span></p>
+<p><span class="math display">\[P(\text{par}) = 1 - 0{,}99726 = 0{,}00274 \approx 0{,}27\%\]</span></p>
+<p>Bem pequena, como a intuição esperava.</p>
+<p><strong>Com 3 pessoas.</strong> A terceira precisa fugir dos dois dias já ocupados: sobram 363.</p>
+<p><span class="math display">\[P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} \times \frac{363}{365} = 0{,}99726 \times 0{,}99452 = 0{,}99180\]</span></p>
+<p><span class="math display">\[P(\text{par}) = 1 - 0{,}99180 \approx 0{,}82\%\]</span></p>
+<p><strong>Com 4 pessoas.</strong> A quarta tem 362 dias livres.</p>
+<p><span class="math display">\[P(\text{ninguém coincide}) = 0{,}99180 \times \frac{362}{365} = 0{,}99180 \times 0{,}99178 = 0{,}98364\]</span></p>
+<p><span class="math display">\[P(\text{par}) = 1 - 0{,}98364 \approx 1{,}64\%\]</span></p>
+<p>Percebeu o padrão? Cada pessoa nova <strong>multiplica</strong> a chance de ninguém coincidir por um número um pouquinho menor que 1. Um pouquinho de cada vez… mas são muitas multiplicações.</p>
+<hr>
+</section>
+<section id="a-fórmula-geral" class="level2">
+<h2 class="anchored" data-anchor-id="a-fórmula-geral">A fórmula geral</h2>
+<p>Vamos olhar com calma para o padrão das contas acima. Cada pessoa que entra na sala encontra alguns dias já “ocupados” pelas pessoas que entraram antes dela:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Quem entra</th>
+<th style="text-align: center;">Quantas pessoas já estão na sala</th>
+<th style="text-align: center;">Dias livres</th>
+<th style="text-align: center;">Fator da conta</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1ª pessoa</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"><span class="math inline">\(365 - 0 = 365\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{365}{365}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2ª pessoa</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;"><span class="math inline">\(365 - 1 = 364\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{364}{365}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3ª pessoa</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;"><span class="math inline">\(365 - 2 = 363\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{363}{365}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4ª pessoa</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;"><span class="math inline">\(365 - 3 = 362\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{362}{365}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Repare na coluna do meio: quando a <strong>4ª</strong> pessoa entra, <strong>3</strong> já estão lá dentro. Quando a <strong>10ª</strong> entra, <strong>9</strong> já estão lá. Sempre uma a menos que a posição de quem está entrando.</p>
+<p>Então, quando a pessoa de número <span class="math inline">\(k\)</span> entra, já há <span class="math inline">\(k - 1\)</span> pessoas na sala. Como estamos calculando o caso em que ninguém coincide, cada uma delas ocupa um dia diferente: são <span class="math inline">\(k - 1\)</span> dias ocupados. Sobram:</p>
+<p><span class="math display">\[\text{dias livres para a } k\text{-ésima pessoa} = 365 - (k - 1)\]</span></p>
+<p>A última pessoa de um grupo de <span class="math inline">\(n\)</span> pessoas é a de número <span class="math inline">\(k = n\)</span>. Ela encontra <span class="math inline">\(n - 1\)</span> pessoas na sala e, portanto, <span class="math inline">\(365 - (n - 1)\)</span> dias livres. Por exemplo, num grupo de 23 pessoas, a 23ª encontra 22 dias ocupados e <span class="math inline">\(365 - 22 = 343\)</span> dias livres.</p>
+<p>Juntando tudo, multiplicamos um fator para cada pessoa, da 1ª até a <span class="math inline">\(n\)</span>-ésima:</p>
+<p><span class="math display">\[P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} \times \frac{363}{365} \times \cdots \times \frac{365 - (n-1)}{365}\]</span></p>
+<p>Para 23 pessoas, isso é:</p>
+<p><span class="math display">\[P(\text{ninguém coincide}) = \frac{365}{365} \times \frac{364}{365} \times \cdots \times \frac{343}{365} = 0{,}4927\]</span></p>
+<p>E, como antes:</p>
+<p><span class="math display">\[P(\text{pelo menos um par}) = 1 - P(\text{ninguém coincide})\]</span></p>
+<p>Fazendo essa conta para alguns tamanhos de grupo:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Pessoas na sala</th>
+<th style="text-align: center;">Chance de pelo menos um par</th>
+<th style="text-align: center;">Número de pares possíveis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">2,7%</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">11,7%</td>
+<td style="text-align: center;">45</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">41,1%</td>
+<td style="text-align: center;">190</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>23</strong></td>
+<td style="text-align: center;"><strong>50,7%</strong></td>
+<td style="text-align: center;"><strong>253</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">30</td>
+<td style="text-align: center;">70,6%</td>
+<td style="text-align: center;">435</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">89,1%</td>
+<td style="text-align: center;">780</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>50</strong></td>
+<td style="text-align: center;"><strong>97,0%</strong></td>
+<td style="text-align: center;"><strong>1.225</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">99,4%</td>
+<td style="text-align: center;">1.770</td>
+</tr>
+</tbody>
+</table>
+<p>Com 23 pessoas, ganhar a aposta é como tirar cara ou coroa. Com 50, é quase certeza.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="imagens/aniversario_grafico.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<hr>
+</section>
+<section id="por-que-a-nossa-intuição-erra-tanto" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-a-nossa-intuição-erra-tanto">Por que a nossa intuição erra tanto?</h2>
+<p>Porque, quando ouvimos a pergunta, pensamos automaticamente em <strong>nós mesmos</strong>: <em>“Qual a chance de alguém aqui fazer aniversário no <strong>meu</strong> dia?”</em></p>
+<p>Aqui a conta muda. Numa sala de 50 pessoas, você compara o seu aniversário com as outras 49. Cada uma tem <span class="math inline">\(\frac{364}{365}\)</span> de chance de <strong>não</strong> cair no seu dia:</p>
+<p><span class="math display">\[P(\text{alguém no meu dia}) = 1 - \left(\frac{364}{365}\right)^{49} = 1 - 0{,}874 \approx 12{,}6\%\]</span></p>
+<p>Ou seja: <strong>12,6%</strong> para “alguém no meu dia” contra <strong>97%</strong> para “quaisquer duas pessoas”. É exatamente essa diferença que a linha tracejada do gráfico mostra.</p>
+<p>A pergunta do aniversário envolve <strong>todas as relações</strong> da sala. A Ana pode coincidir com o Caio, o Caio com a Eva, a Bia com o Davi… Cada par de pessoas é uma nova chance de coincidência.</p>
+<p>E quantos pares existem? Cada pessoa pode formar par com as outras <span class="math inline">\(n-1\)</span>, mas assim cada par é contado duas vezes (Ana–Caio é o mesmo par que Caio–Ana). Por isso dividimos por 2:</p>
+<p><span class="math display">\[\text{número de pares} = \frac{n \times (n-1)}{2}\]</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="imagens/aniversario_pares.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<ul>
+<li>Com 5 pessoas: <span class="math inline">\(\frac{5 \times 4}{2} = 10\)</span> pares.</li>
+<li>Com 23 pessoas: <span class="math inline">\(\frac{23 \times 22}{2} = 253\)</span> pares.</li>
+<li>Com 50 pessoas: <span class="math inline">\(\frac{50 \times 49}{2} = 1.225\)</span> pares!</li>
+</ul>
+<p>Agora uma curiosidade bonita. Para ter 50% de chance de alguém fazer aniversário <strong>no seu dia</strong>, você precisaria de cerca de <strong>253 outras pessoas</strong>. Esse número já apareceu ali em cima: é a quantidade de pares que se forma com as <strong>23 pessoas</strong> da aposta. A intuição conta as pessoas; a matemática conta as relações entre elas.</p>
+<hr>
+</section>
+<section id="ensina-nos-a-contar-os-nossos-dias" class="level2">
+<h2 class="anchored" data-anchor-id="ensina-nos-a-contar-os-nossos-dias">Ensina-nos a contar os nossos dias</h2>
+<p>No Salmo 90, o único salmo atribuído a Moisés, há um pedido que sempre me chamou atenção:</p>
+<blockquote class="blockquote">
+<p><em>“Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sábios.”</em> — Salmo 90:12</p>
+</blockquote>
+<p>Moisés pede para aprender a <strong>contar os dias</strong>. E repare: ele <strong>pede para ser ensinado</strong>, como quem reconhece que, sozinhos, contamos mal.</p>
+<p>O problema do aniversário mostra isso de um jeito muito concreto. Diante de 365 dias e 50 pessoas, quase todo mundo erra a conta, e erra feio: chuta 15% quando a resposta é 97%. Precisamos de um método, de humildade para fazer a conta com cuidado e de disposição para aceitar quando o resultado contraria o que achávamos.</p>
+<p>O mesmo salmo lembra que a nossa vida dura <strong>setenta, oitenta anos</strong> (v. 10). Setenta anos são <span class="math inline">\(70 \times 365 = 25.550\)</span> dias. Parece muito, mas é um número que cabe numa calculadora. Contar os dias, no sentido do Salmo, é perceber que eles são <strong>finitos</strong>, que cada um importa e que viver com sabedoria começa por enxergar a realidade como ela é.</p>
+<hr>
+</section>
+<section id="a-conta-que-olha-para-o-outro" class="level2">
+<h2 class="anchored" data-anchor-id="a-conta-que-olha-para-o-outro">A conta que olha para o outro</h2>
+<p>O erro da intuição tem uma lição a mais. Ela erra porque olha para <strong>“o meu dia”</strong>. A conta certa olha para <strong>todas as relações</strong> da sala.</p>
+<p>Paulo, ao descrever a igreja como um corpo, mostra como os membros estão ligados uns aos outros:</p>
+<blockquote class="blockquote">
+<p><em>“De maneira que, se um membro padece, todos os membros padecem com ele; e, se um membro é honrado, todos os membros se regozijam com ele.”</em> — 1 Coríntios 12:26</p>
+</blockquote>
+<p>Numa comunidade de 50 pessoas, existem 50 vidas e <strong>1.225 relações</strong> entre elas. Talvez seja por isso que a vida em comunidade surpreende tanto, para o bem e para o mal. A riqueza (e a complexidade) de um grupo cresce no ritmo dos <strong>pares</strong>, bem mais rápido que o número de pessoas.</p>
+<hr>
+</section>
+<section id="coincidência-ou-providência" class="level2">
+<h2 class="anchored" data-anchor-id="coincidência-ou-providência">Coincidência ou providência?</h2>
+<p>Quantas vezes já ouvimos: <em>“Não acredito, você faz aniversário no mesmo dia que eu! Isso é um sinal!”</em></p>
+<p>A matemática nos ajuda a ter <strong>discernimento</strong> aqui. Numa sala de 50 pessoas, encontrar dois aniversários iguais é o esperado. Chamar isso de milagre seria contar mal os dias.</p>
+<p>E isso combina com a fé. A Bíblia sempre colocou o “acaso” debaixo do governo de Deus:</p>
+<blockquote class="blockquote">
+<p><em>“A sorte se lança no regaço, mas do SENHOR procede toda a sua disposição.”</em> — Provérbios 16:33</p>
+</blockquote>
+<p>As leis da probabilidade, que fazem o 97% aparecer em qualquer sala do mundo, também são parte da ordem que o Criador colocou na criação. O que para nós parece aleatório, para Ele é conhecido em detalhes:</p>
+<blockquote class="blockquote">
+<p><em>“E até mesmo os cabelos da vossa cabeça estão todos contados.”</em> — Mateus 10:30</p>
+</blockquote>
+<p>Nós precisamos de fórmulas, tabelas e gráficos para contar os dias. Deus conta até os cabelos.</p>
+<hr>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Dica</span>💻 Quer conferir no computador?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Com poucas linhas de Python você reproduz a tabela inteira:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> chance_de_par(n):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    ninguem <span class="op">=</span> <span class="fl">1.0</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n <span class="op">+</span> <span class="dv">1</span>):              <span class="co"># pessoa 1, 2, ..., n</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>        ninguem <span class="op">*=</span> (<span class="dv">365</span> <span class="op">-</span> (k <span class="op">-</span> <span class="dv">1</span>)) <span class="op">/</span> <span class="dv">365</span>   <span class="co"># a k-ésima pessoa tem 365 - (k - 1) dias livres</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">1</span> <span class="op">-</span> ninguem</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> n <span class="kw">in</span> [<span class="dv">5</span>, <span class="dv">10</span>, <span class="dv">20</span>, <span class="dv">23</span>, <span class="dv">30</span>, <span class="dv">40</span>, <span class="dv">50</span>, <span class="dv">60</span>]:</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(n, <span class="st">"pessoas:"</span>, <span class="bu">round</span>(<span class="dv">100</span> <span class="op">*</span> chance_de_par(n), <span class="dv">1</span>), <span class="st">"%"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>🎥 Assista à aula
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Anos atrás gravei uma aula sobre o Problema do Aniversário para o meu canal. Naquela época os vídeos eram dedicados só ao ensino da matemática, então a aula traz as contas e o raciocínio do problema, sem a reflexão de fé deste artigo. Os dois se completam: o vídeo ensina a matemática, e este texto acrescenta a reflexão.</p>
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/SuMGlnyQpeQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
+</iframe>
+</div>
+</div>
+<p><strong>Então, quanto vale a sua intuição?</strong></p>
+<p>Ela é um bom ponto de partida, e a conta feita com cuidado confirma ou corrige o que ela diz. O problema do aniversário nos ensina a desconfiar do primeiro chute, a fazer a conta com cuidado e a olhar para as relações entre todos. E nos lembra do pedido de Moisés: que Deus nos ensine a contar os nossos dias, para que alcancemos corações sábios.</p>
+<p><em>Citações bíblicas: Almeida Revista e Corrigida (ARC).</em></p>
+<hr>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/davimatfacil\.github\.io\/prof-davi-rocha");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Prof.&nbsp;Davi Rocha</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Também faço consultoria em estatística e machine learning: <a href="https://davimatfacil.github.io/meu-site/">conheça o site profissional</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

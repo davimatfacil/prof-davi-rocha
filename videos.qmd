@@ -1,0 +1,69 @@
+---
+title: "Vídeos"
+subtitle: "Aulas curtas do canal no YouTube"
+toc: false
+---
+
+Exemplos do meu jeito de explicar. Os artigos do site retomam várias destas aulas com mais calma.
+
+::: {.panel-tabset}
+
+## Matemática Básica
+
+**Comparando Números Naturais**
+
+Aula didática sobre conceitos fundamentais para estudantes iniciantes.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/ng8s2lVNOzs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Matemática Aplicada
+
+**Oferta e Demanda Linear**
+
+Exercício aplicado de funções lineares no contexto econômico.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/YMH6cdNKADE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+---
+
+**Função Custo, Receita e Lucro**
+
+Aplicação de funções lineares em análise de negócios.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/a6o7QFFcdSM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Matemática Financeira
+
+**Taxa Efetiva e Nominal**
+
+Convenção Linear e Exponencial em Matemática Financeira.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/I2fKo2c1rmI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Probabilidade
+
+**Problema do Aniversário**
+
+Conceito fascinante de probabilidades aplicado a um problema clássico.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/SuMGlnyQpeQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Programação Python
+
+**Conversão de Variáveis Categóricas**
+
+Como criar variáveis dummy em Python para Machine Learning.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/TwVBewyylfk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Programação R
+
+**Renomear Colunas no R**
+
+Dica rápida e prática para manipulação de dados em R.
+
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/VR7zywvvTmE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+:::
+
+[Ver Mais no Canal →](https://www.youtube.com/@DaviRocha_ML){.btn .btn-danger target="_blank"}
