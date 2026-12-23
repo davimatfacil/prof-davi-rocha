@@ -89,7 +89,7 @@ Jogo de labirinto sobre **Êxodo 13–17**. A criança guia o povo de Israel pel
 
 [Bíblia]{.badge .text-bg-primary} [Pinball]{.badge .text-bg-secondary}
 
-Pinball sobre **Josué 6**. A bolinha dá voltas ao redor de Jericó e acerta as torres da muralha, e cada volta completa conta um dia. No sétimo dia a muralha cai e começa a fase bônus, com a casa de Raabe e o cordão vermelho para salvar a família dela. No celular, cada metade da tela mexe uma alavanca; no computador, as setas. A lição: foi pela fé que os muros caíram (Hebreus 11:30).
+Pinball sobre **Josué 6**, em três fases. Nos seis dias, cada volta da bolinha ao redor de Jericó conta um dia. No sétimo dia a bolinha fica mais rápida e é preciso dar sete voltas sem deixá-la cair. Quando a muralha cai, há 30 segundos para acertar três vezes a casa de Raabe, a do cordão vermelho, e salvar o pai, a mãe e os irmãos dela. No celular, cada metade da tela mexe uma alavanca; no computador, as setas. A lição: foi pela fé que os muros caíram (Hebreus 11:30).
 
 [▶ Jogar](https://davimatfacil.github.io/muralhas-jerico/){.btn .btn-success target="_blank"}
 :::
