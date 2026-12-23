@@ -1,7 +1,7 @@
 ---
 title: "Jogos"
 subtitle: "Jogos educativos gratuitos, criados para aprender brincando"
-description: "Jogos educativos gratuitos de Davi Rocha: Trilha de Abraão, Arca da Tabuada, Conquista da Grade, A Arca de Noé, Davi e Golias, Juízes, Labirinto do Êxodo, Divisão, Balança do Peso Justo e Batalha de Funções. Abrem direto no navegador."
+description: "Jogos educativos gratuitos de Davi Rocha: Trilha de Abraão, Arca da Tabuada, Conquista da Grade, A Arca de Noé, Davi e Golias, Juízes, Labirinto do Êxodo, Muralhas de Jericó, Divisão, Balança do Peso Justo e Batalha de Funções. Abrem direto no navegador."
 image: img/trilha-de-abraao.png
 toc: false
 ---
@@ -78,6 +78,20 @@ Jogo da memória sobre o livro de **Juízes**: a criança junta cada juiz com o 
 Jogo de labirinto sobre **Êxodo 13–17**. A criança guia o povo de Israel pelo deserto, numa grade vista de cima, e passa por quatro paradas: segue a coluna de nuvem e de fogo, leva a madeira às águas amargas de Mara, recolhe o maná um dia de cada vez e leva Moisés até a rocha que dá água. Há uma aba para os pequenos e outra para 8 a 12 anos, e o labirinto muda a cada partida. A lição que amarra tudo: Deus cuida de nós um dia de cada vez.
 
 [▶ Jogar](https://davimatfacil.github.io/labirinto-exodo/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🎺 Muralhas de Jericó
+
+[Bíblia]{.badge .text-bg-primary} [Pinball]{.badge .text-bg-secondary}
+
+Pinball sobre **Josué 6**. A bolinha dá voltas ao redor de Jericó e acerta as torres da muralha, e cada volta completa conta um dia. No sétimo dia a muralha cai e começa a fase bônus, com a casa de Raabe e o cordão vermelho para salvar a família dela. No celular, cada metade da tela mexe uma alavanca; no computador, as setas. A lição: foi pela fé que os muros caíram (Hebreus 11:30).
+
+[▶ Jogar](https://davimatfacil.github.io/muralhas-jerico/){.btn .btn-success target="_blank"}
 :::
 :::
 :::
