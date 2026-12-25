@@ -1,7 +1,7 @@
 ---
 title: "Jogos"
 subtitle: "Jogos educativos gratuitos, criados para aprender brincando"
-description: "Jogos educativos gratuitos de Davi Rocha: Trilha de Abraão, Arca da Tabuada, Conquista da Grade, A Arca de Noé, Davi e Golias, Juízes, Labirinto do Êxodo, Muralhas de Jericó, Divisão, Balança do Peso Justo e Batalha de Funções. Abrem direto no navegador."
+description: "Jogos educativos gratuitos de Davi Rocha: Trilha de Abraão, Arca da Tabuada, Conquista da Grade, A Arca de Noé, Davi e Golias, Juízes, Labirinto do Êxodo, Muralhas de Jericó, Chuva de Nomes, Divisão, Balança do Peso Justo e Batalha de Funções. Abrem direto no navegador."
 image: img/trilha-de-abraao.png
 toc: false
 ---
@@ -92,6 +92,20 @@ Jogo de labirinto sobre **Êxodo 13–17**. A criança guia o povo de Israel pel
 Pinball sobre **Josué 6**, em três fases. Nos seis dias, cada volta da bolinha ao redor de Jericó conta um dia. No sétimo dia a bolinha fica mais rápida e é preciso dar sete voltas; você ganha uma bola extra, e se ela cair as voltas já feitas continuam valendo. Quando a muralha cai, há 30 segundos para acertar três vezes a casa de Raabe, a do cordão vermelho, e salvar o pai, a mãe e os irmãos dela. No celular, cada metade da tela mexe uma alavanca; no computador, as setas. A lição: foi pela fé que os muros caíram (Hebreus 11:30).
 
 [▶ Jogar](https://davimatfacil.github.io/muralhas-jerico/){.btn .btn-success target="_blank"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### 🫧 Chuva de Nomes
+
+[Bíblia]{.badge .text-bg-primary} [Crianças]{.badge .text-bg-secondary} [Arrastar e juntar]{.badge .text-bg-secondary}
+
+Bolhas com nomes da Bíblia caem do alto e ficam flutuando pela tela, cada uma com um nome diferente. A criança arrasta uma bolha até outra da **mesma família**, e as duas grudam numa bolha maior, com os nomes dentro. Com três nomes juntos, a bolha estoura e caem bolhas novas. São três fases: Patriarcas, Juízes e Reis; Profetas, Apóstolos e Fruto do Espírito; e um desafio final com as seis famílias, sem cores. Cada nome entra num álbum, com a referência para ler na Bíblia.
+
+[▶ Jogar](https://davimatfacil.github.io/chuva-de-nomes/){.btn .btn-success target="_blank"}
 :::
 :::
 :::
