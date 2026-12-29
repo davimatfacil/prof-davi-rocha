@@ -4,7 +4,7 @@ subtitle: "Aulas escritas, com calma e passo a passo"
 toc: false
 ---
 
-Cada artigo segue o jeito das minhas aulas: um exemplo do dia a dia, a conta feita com calma e, em vários deles, exercícios com gabarito. Equação aqui é balança em equilíbrio: o que faço de um lado, faço do outro.
+Cada artigo segue o jeito das minhas aulas: um exemplo do dia a dia, a conta feita com calma e, em vários deles, exercícios com gabarito.
 
 ## 🔢 Matemática Básica
 
